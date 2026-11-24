@@ -1,0 +1,310 @@
+{
+  "paquete": "Mila unified bundle v3",
+  "archivos": [
+    {
+      "ruta": "README_INSTALACION.md",
+      "bytes": 3548,
+      "sha256": "503f82424ada74f2c430a157fe9317e527e02b8599ef9730f0e7eb187fd0b1d9"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/00.png",
+      "bytes": 99916,
+      "sha256": "a713c084b797030e0efe88ed653cd027dc78a256c6662f41216e99cf86a66423"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/01.png",
+      "bytes": 106483,
+      "sha256": "ed8f24232d0663b4d9aa776c39977e1cf623cc4d5e35763575d22fd0c61ad107"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/02.png",
+      "bytes": 111051,
+      "sha256": "b0e820f352e28d39f521807361d952245ff27e50bab081b664a84a03fa55f079"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/03.png",
+      "bytes": 115527,
+      "sha256": "fbe4d6c82b1ea71a0269cfebbdeef7444e9757952c7548aeb3cbb0c8d21a4b54"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/04.png",
+      "bytes": 113534,
+      "sha256": "e8dfcdfe2240503b7473a0916bc7f90209b5f1adad6cfa3e104aa3b3d2e3aec9"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/05.png",
+      "bytes": 109312,
+      "sha256": "870f5cf2f9a82439bceac967acec5e69ab2153e42d4ef3962c657f1ff15ea152"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/06.png",
+      "bytes": 110070,
+      "sha256": "11f529dba79d5d9485357de36964355536f4e55cc21cbe9168d1c1e1bc90eb3e"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/07.png",
+      "bytes": 109755,
+      "sha256": "d02985e587a3ba6eab3212d0a540f458d4c4d408aab636ffd9ffe500f428976f"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/08.png",
+      "bytes": 103196,
+      "sha256": "5661512a4d734d5eb4a8a2accee67c62e1d22f8439aaaa98af9c7e84280c0896"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/atlas_3x3.png",
+      "bytes": 956461,
+      "sha256": "05d0cc6d7017ac1f7153127af5afeeaffbf9e3f4402e4f7cefd57ea5827b140f"
+    },
+    {
+      "ruta": "assets/mila/animaciones/celebrar/celebrar_vista_previa.gif",
+      "bytes": 299813,
+      "sha256": "a5863e0d4f5eee773d8a93d5cd45e97bddf7c71241d1f6b0111c9197a0ab612d"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/00.png",
+      "bytes": 101238,
+      "sha256": "c4266dc60ea412e8a38b133c7cd57ec1ca406ad03ab7a2719bd654229c7729a5"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/01.png",
+      "bytes": 103639,
+      "sha256": "200d36010d7c4e52346b2fbde4e183cec9f54c0b17010a92ecf6cf341bd59347"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/02.png",
+      "bytes": 106876,
+      "sha256": "3155c79b44f28b40a1750b4aee1972cc188523df6d8dbd74e69166dba2f5a249"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/03.png",
+      "bytes": 114594,
+      "sha256": "9130b7d5ccf76e0c2f576f0c45c6f615fc15111b615f5427a531ac3067eda571"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/04.png",
+      "bytes": 115166,
+      "sha256": "42315fe3baa1d76bf5324de5b883ec0e79a2bc3ba8b61f6d15ebf84483037def"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/05.png",
+      "bytes": 111188,
+      "sha256": "78d0733ea7ffd91a80f7ad85675a2b1a2aa2fca4643bfcb2dd561b96639b7e9a"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/06.png",
+      "bytes": 110448,
+      "sha256": "6a48da7480cb2da91d90a7fbbb91fd644d899eb927eb67bd6b9ef3a62b5d1df2"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/07.png",
+      "bytes": 108789,
+      "sha256": "e14aab4e43e918c5d76388d5082e092b8397776c37a54f302de46a5a47f9a0a2"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/08.png",
+      "bytes": 103114,
+      "sha256": "7e41a8899d8e4fd56e5cc4775bfb1c8adccffc082e496c628742c1c9100fbb40"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/atlas_3x3.png",
+      "bytes": 959158,
+      "sha256": "ac5ca90ee635c09251716ba3c663765de013d136ed2b8e84e5c3f2875c421cea"
+    },
+    {
+      "ruta": "assets/mila/animaciones/hablar/hablar_vista_previa.gif",
+      "bytes": 291011,
+      "sha256": "de054abcb7774dea64f1cb37d4674877f1a6ef42e67cbc8bb53afce32831a4f1"
+    },
+    {
+      "ruta": "assets/mila/animaciones/manifest.json",
+      "bytes": 2319,
+      "sha256": "dd3d7d1fcde59ee0990af97eab240e10d34ba264ae82cd3cfac6e596fb1e09e3"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/00.png",
+      "bytes": 101291,
+      "sha256": "753aed1e26f186597d162108e64fc337c34761380bb796a843c47b67102522da"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/01.png",
+      "bytes": 108038,
+      "sha256": "2fbcdcb5730c3b005530bf4af4574d927a266c679d54d7fb27c1f96e92285dc6"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/02.png",
+      "bytes": 106638,
+      "sha256": "479b7455e401f193cce765d7d9c0437e465354eff7b99ac2573db863ab73f54c"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/03.png",
+      "bytes": 111081,
+      "sha256": "94d4c47ebb6c9af646ff5411920ab67927018bcd39d0af02ebcea46badc70b21"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/04.png",
+      "bytes": 108887,
+      "sha256": "e111d44a148682d48a04b7b62526a22adee5a75c3037c0a4e8ebf4c7251af01a"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/05.png",
+      "bytes": 112984,
+      "sha256": "529705b5dc507a8d2a3558e9a1598e443ab0645a866cc612c22422e51d112d41"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/06.png",
+      "bytes": 115565,
+      "sha256": "6d9b47cc045f1016e81b8c9ff0030647a831a5f5b3a57a73a78fcd4340a8de47"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/07.png",
+      "bytes": 112198,
+      "sha256": "99714635e7dbe2d3fb0eb12fdd74cc819959bfbc00de64212f839acc698c36ce"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/08.png",
+      "bytes": 108727,
+      "sha256": "93b109801c5c05a4f6f0810197425b04d8e93aa09c6119b6fc46235df724ee76"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/atlas_3x3.png",
+      "bytes": 964827,
+      "sha256": "42ad965cf15227817037d84c5711a363d3cb930cc26cb8ee0a39eb4b2c7d66ee"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar/saludar_vista_previa.gif",
+      "bytes": 285158,
+      "sha256": "907f04dcb92f306ce777f12c2d36e21905ae36c05b661086dfc8be7124849948"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/00.png",
+      "bytes": 60569,
+      "sha256": "1a5d2f3055616b648d1cfdf96ba46a3833649feef6d2389ea0a388c739db29d5"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/01.png",
+      "bytes": 62520,
+      "sha256": "0c26d7b130770e4df1ea65d6f9b23a5f987add20959549becb895e09e37c8a79"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/02.png",
+      "bytes": 62799,
+      "sha256": "9faf5bd1377340d0713e13dd91624dba46f0640e01af402357c17b72246548e4"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/03.png",
+      "bytes": 62833,
+      "sha256": "99f8d3f84ccaece10f28606b4e2b7faba5987583cfecdc78f5a00689973213ba"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/04.png",
+      "bytes": 62868,
+      "sha256": "f70dd51593836f99101b4cf48557b0f17952535876d8e7241be16538d9dab277"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/05.png",
+      "bytes": 64031,
+      "sha256": "c6aa5e54b11a585058d8bc02d89c66890b429813cac08132651677c111b17fd4"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/06.png",
+      "bytes": 64317,
+      "sha256": "7b20df2b5dd0e8b56615ba475507abaede829a296001b41dec930ecc3fd2565e"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/07.png",
+      "bytes": 63040,
+      "sha256": "6139e9f42c70c2941d1d4db78d450a29e31e7c291398a3ae0fbac754b1c18531"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/08.png",
+      "bytes": 62103,
+      "sha256": "a29bf11e33d1d8e93cf22134f7dff521294b575c42ce4481667fbf31d3851f95"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/atlas_3x3.png",
+      "bytes": 548002,
+      "sha256": "b31a8194b88ae25c4d8d6e26c2023565dc061214b21e3c901b6d50916808473c"
+    },
+    {
+      "ruta": "assets/mila/animaciones/saludar_cuerpo_completo/saludar_cuerpo_completo_vista_previa.gif",
+      "bytes": 180978,
+      "sha256": "4547febf7b947fc5daedd4cca48be39573866023ca8f3be338f2a7b204946eb4"
+    },
+    {
+      "ruta": "assets/mila/fondos/bagua_rio_estilizado.jpg",
+      "bytes": 625303,
+      "sha256": "cd159dee5d24a46b1ddda8d57ab22f3696721d82105d8f18bb76ede325514229"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_01_bosque.png",
+      "bytes": 142482,
+      "sha256": "eedbc1923bdace11906a2c980eefe7ea2590361513499afaaf86d86555a6cfcd"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_02_conversaciones.png",
+      "bytes": 120635,
+      "sha256": "0b0f841cd75498f27810c9d50d7b43a6954d69518ccfd4d85e528aa2a51d96f5"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_03_relato.png",
+      "bytes": 137502,
+      "sha256": "ccea32d5d39b63f4e3207198afdacd0878b9e9e6dfdf05795c9cf844c0d443c0"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_04_matematica.png",
+      "bytes": 119409,
+      "sha256": "b9b018f0f8ac32c24359abbe71e01c3725aa99c3220c958a8d59b948464f4883"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_05_guardianes.png",
+      "bytes": 127640,
+      "sha256": "daacb8470b4a0c03f619fa9d6fe9bf879de61672c70bd15ac6c8002592cfd923"
+    },
+    {
+      "ruta": "assets/mila/iconos/mj_06_detectives.png",
+      "bytes": 131106,
+      "sha256": "db11ce0dd342a0734fac50230d079ff1ba5215a874a8c9f2cbbc975e6f1b1718"
+    },
+    {
+      "ruta": "assets/mila/personajes/mila_guia.png",
+      "bytes": 1244050,
+      "sha256": "c1237836037354837e841628e537ea1820bb3768e7c0858574f7269c6ee20626"
+    },
+    {
+      "ruta": "assets/mila/ui_banner_madera.png",
+      "bytes": 17111,
+      "sha256": "125401dd37868b9430a2d31ccbbf01a596d72835660225701963b3d81ed78c9a"
+    },
+    {
+      "ruta": "design/ANIMACIONES_MILA_V3.md",
+      "bytes": 3960,
+      "sha256": "199665fe0a8e91fe19f628ff3d03ecad4f791465733e59682e3669180bb49a83"
+    },
+    {
+      "ruta": "design/BRIEF_UNICO_MILA_V3.md",
+      "bytes": 10556,
+      "sha256": "f1adef29ac450b2d46d0e1b2c6442d681905309fc64dc7f7e30c33480d080961"
+    },
+    {
+      "ruta": "design/referencias/01_REFERENCIA_ELEGIDA_POR_USUARIO.jpg",
+      "bytes": 887822,
+      "sha256": "e9e51cf3a42c91295ae6fd364ee723cbc9ea7d1edf560c55cba5bcc5ff3dd53a"
+    },
+    {
+      "ruta": "design/referencias/02_VARIANTE_SIN_TITULO_GRANDE.png",
+      "bytes": 3097034,
+      "sha256": "2d3471f579e3662aef1a28c5f218a9720d49de1ca0a025c112d5d03a7d9515a2"
+    },
+    {
+      "ruta": "design/referencias/03_PERSONAJE_CONCEPTO.png",
+      "bytes": 2428122,
+      "sha256": "eeca99d5e5fa9d73310bf846b5aa19dfebce40f5b75cfe2c30d3a3260c93ba1f"
+    },
+    {
+      "ruta": "design/referencias/04_CONCEPTO_4_PANTALLAS_ALTERNATIVO.png",
+      "bytes": 2932027,
+      "sha256": "64cc98074094b4727c3e7f021c2d75afd3a02b355d69ec228883b0b56ebe550e"
+    }
+  ]
+}
