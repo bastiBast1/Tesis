@@ -57,6 +57,17 @@ add_subdirectory("runner")
 # them to the application.
 include(flutter/generated_plugins.cmake)
 
+# The WinRT headers in SDK 19041 still use the pre-C++20 coroutine ABI.
+if(MSVC AND TARGET audioplayers_windows_plugin
+   AND CMAKE_VS_WINDOWS_TARGET_PLATFORM_VERSION VERSION_LESS "10.0.22000.0")
+  get_target_property(audio_features audioplayers_windows_plugin COMPILE_FEATURES)
+  list(REMOVE_ITEM audio_features cxx_std_20)
+  set_property(TARGET audioplayers_windows_plugin PROPERTY COMPILE_FEATURES ${audio_features})
+  set_property(TARGET audioplayers_windows_plugin PROPERTY CXX_STANDARD 17)
+  target_compile_options(audioplayers_windows_plugin PRIVATE /await)
+  target_compile_definitions(audioplayers_windows_plugin PRIVATE
+    _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS)
+endif()
 
 # === Installation ===
 # Support files are copied into place next to the executable, so that it can

@@ -1,0 +1,1045 @@
+{
+  "version": "1.0.0-borrador",
+  "descripcion": "Correspondencia escena-vocabulario de Mila, propuesta pedagógica aún no validada en la comunidad.",
+  "fuentes": {
+    "diccionario": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+    "manual_cultura": "https://centroderecursos.cultura.pe/sites/default/files/rb/pdf/manual-para-el-uso-awajun.pdf",
+    "numeracion_uniciencia": "https://publica2.una.ac.cr/revistas/uniciencia/%2835-1%29/Art_04_35-1.html"
+  },
+  "estados_validacion": {
+    "documentado_por_validar": "Entrada hallada en referencia, pendiente de confirmación local de ortografía, fonología y pertinencia",
+    "frase_previa_por_validar": "Frase del prototipo anterior sin ratificación aquí; no usar para calificar como correcta antes de validación",
+    "traduccion_pendiente": "No se seleccionó forma awajún confiable todavía"
+  },
+  "unidades": [
+    {
+      "id": "U01",
+      "titulo": "Nos conocemos",
+      "imagen": "saludos_en_la_aldea_amazónica.png",
+      "meta": "Saludar, presentarse, responder y despedirse en una secuencia breve.",
+      "vocab": [
+        {
+          "es": "saludo",
+          "aw": "kumpamát",
+          "zona_visual": "Niño y niña levantan una mano",
+          "interaccion": "dialogo_escena",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "amigo/a",
+          "aw": "ámik",
+          "zona_visual": "Dos niños interactúan y se saludan",
+          "interaccion": "dialogo_escena",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "La amistad debe establecerse en la narración; no se infiere por apariencia.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "casa",
+          "aw": "jéga",
+          "zona_visual": "Vivienda de la derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "nombre",
+          "aw": "dáa",
+          "zona_visual": "Bocadillo de presentación al tocar un personaje",
+          "interaccion": "dialogo_escena",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "gracias",
+          "aw": "sé",
+          "zona_visual": "Niño con canasta como contexto de intercambio",
+          "interaccion": "dialogo_escena",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "El niño no dice gracias en la imagen; añadir diálogo interactivo.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "niño/a",
+          "aw": "úchi",
+          "zona_visual": "Niños que están en el camino",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Uchi es término genérico; las distinciones por género deben validarse.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "saludar",
+          "aw": "kumpamát",
+          "zona_visual": "Dos niños saludándose",
+          "interaccion": "dialogo_escena",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [
+        {
+          "es": "¿Cómo estás?",
+          "aw": "Wajuk pujame?",
+          "zona_visual": "Bocadillo al seleccionar al niño",
+          "interaccion": "opcion_dialogo",
+          "estatus_linguistico": "frase_previa_por_validar",
+          "fuente": "proyecto_previo",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "Estoy bien",
+          "aw": "Maak pujajai",
+          "zona_visual": "Respuesta del segundo niño",
+          "interaccion": "opcion_dialogo",
+          "estatus_linguistico": "frase_previa_por_validar",
+          "fuente": "proyecto_previo",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "¿Cómo te llamas?",
+          "aw": "Yaita dagmesh?",
+          "zona_visual": "Intercambio de nombres",
+          "interaccion": "opcion_dialogo",
+          "estatus_linguistico": "frase_previa_por_validar",
+          "fuente": "proyecto_previo",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "Hasta luego",
+          "aw": "Ajum wainiami",
+          "zona_visual": "Despedida en camino",
+          "interaccion": "opcion_dialogo",
+          "estatus_linguistico": "frase_previa_por_validar",
+          "fuente": "proyecto_previo",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "lecciones": [
+        "Mila me saluda",
+        "¿Cómo estás?",
+        "Mi nombre y mis amigos",
+        "Mi primera conversación"
+      ],
+      "requiere_complemento": "La imagen de saludo cubre la bienvenida; reutilizar las 3 escenas secundarias existentes para cambios de emociones, presentación y despedida. No son objetos clicables «yo» y «tú»: trabajarlos con diálogo y resaltado.",
+      "asset": "assets/mila/unidades/escenarios/u01.png",
+      "imagen_fuente": "saludos_en_la_aldea_amazónica.png",
+      "sha256": "f3c9f0e536dd17b1a4fca4b44e2ad7e8598bf257ceda8566a8a5718014cfb920",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U02",
+      "titulo": "Mi familia y comunidad",
+      "imagen": "familia_y_escuela_en_la_selva.png",
+      "meta": "Identificar personas y espacios de convivencia mediante una escena familiar y escolar.",
+      "vocab": [
+        {
+          "es": "familia",
+          "aw": "pataá",
+          "zona_visual": "Grupo reunido sobre la estera",
+          "interaccion": "tocar_grupo",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "mamá",
+          "aw": "dukúj",
+          "zona_visual": "Persona adulta de la familia que será señalada por el guion",
+          "interaccion": "personaje_con_identidad",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "No determinar parentesco por apariencia; asignar explícitamente roles mediante narrativa.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "papá",
+          "aw": "ápa",
+          "zona_visual": "Adulto del grupo identificado en el guion",
+          "interaccion": "personaje_con_identidad",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "abuela",
+          "aw": "dukuch",
+          "zona_visual": "Mujer mayor sentada a la derecha del grupo",
+          "interaccion": "personaje_con_identidad",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "manual_cultura",
+          "nota": "Forma de parentesco por validar en Nazareth.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "abuelo",
+          "aw": "apach",
+          "zona_visual": "Hombre mayor sentado a la izquierda del grupo",
+          "interaccion": "personaje_con_identidad",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "manual_cultura",
+          "nota": "Forma de parentesco por validar en Nazareth.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "escuela",
+          "aw": "unúimatai jéga",
+          "zona_visual": "Edificio con pizarra y maestra al fondo",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "docente",
+          "aw": "jintínkagtin",
+          "zona_visual": "Mujer con libro junto al aula",
+          "interaccion": "personaje_con_identidad",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "niño/a",
+          "aw": "úchi",
+          "zona_visual": "Niño sentado escribiendo en un cuaderno",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "canasta",
+          "aw": "chagkín",
+          "zona_visual": "Cesto con frutas delante de la familia",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "casa",
+          "aw": "jéga",
+          "zona_visual": "Viviendas de la aldea",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "fruta",
+          "aw": "yujág",
+          "zona_visual": "Frutas del cesto",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Conozco mi familia",
+        "Mi abuela y mi abuelo",
+        "Mi escuela",
+        "Mi comunidad"
+      ],
+      "requiere_complemento": "No se pueden distinguir con certeza roles de madre/padre/hermano a partir de la cara: se introducen mediante fichas de personajes y narración. Si se enseñan hermanos/primos posteriormente, pedir imágenes dedicadas.",
+      "asset": "assets/mila/unidades/escenarios/u02.png",
+      "imagen_fuente": "familia_y_escuela_en_la_selva.png",
+      "sha256": "27408fc7680c547a67c48a2c830c8f6b7da18b1e652d093f821360d83964c703",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U03",
+      "titulo": "Nuestro entorno",
+      "imagen": "aventura_amazónica_junto_al_río.png",
+      "meta": "Identificar la naturaleza, río y animales mediante toque directo.",
+      "vocab": [
+        {
+          "es": "árbol",
+          "aw": "númi",
+          "zona_visual": "Árbol grande en el extremo izquierdo",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "río",
+          "aw": "namák",
+          "zona_visual": "Corriente de agua central",
+          "interaccion": "tocar_region",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "En el diccionario namák aparece también para pez; necesita contexto.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "agua",
+          "aw": "yúmi",
+          "zona_visual": "Superficie azul del río",
+          "interaccion": "tocar_region",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "canoa",
+          "aw": "kánu",
+          "zona_visual": "Canoa marrón en el centro-derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "pez",
+          "aw": "namák",
+          "zona_visual": "Pez debajo de la canoa",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Namák designa pez y río en el diccionario: diferenciar por ilustración y contexto.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "guacamayo",
+          "aw": "yúsa",
+          "zona_visual": "Ave grande azul-amarilla arriba a la izquierda",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "mariposa",
+          "aw": "wámpishuk",
+          "zona_visual": "Insecto naranja arriba a la derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "sol",
+          "aw": "étsa",
+          "zona_visual": "Sol en el cielo arriba a la derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "piedra",
+          "aw": "káya",
+          "zona_visual": "Piedras junto a la orilla",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "flor",
+          "aw": "yagkú",
+          "zona_visual": "Flor roja en el primer plano inferior izquierdo",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "El trabajo anterior usaba «yágkuj»; contrastar ortografía con el diccionario y hablantes.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "rojo",
+          "aw": "kapántu",
+          "zona_visual": "Color de la flor roja",
+          "interaccion": "asociar_color",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "hoja",
+          "aw": "dúka",
+          "zona_visual": "Hojas grandes en primer plano",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Descubrimos el bosque",
+        "El río y la canoa",
+        "Animales del entorno",
+        "Colores, hojas y flores"
+      ],
+      "requiere_complemento": "Esta escena sí permite doce vocablos visuales, pero evita usar río y pez como distractores sin contexto por la polisemia namák.",
+      "asset": "assets/mila/unidades/escenarios/u03.png",
+      "imagen_fuente": "aventura_amazónica_junto_al_río.png",
+      "sha256": "d9c0cd661211cd99e0e5a8d78523da909c1c3a4d51f597271dba028f29535b4e",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U04",
+      "titulo": "Mi hogar",
+      "imagen": "la_casa_amazónica_de_mila.png",
+      "meta": "Descubrir objetos, espacios y usos cotidianos de una vivienda.",
+      "vocab": [
+        {
+          "es": "casa",
+          "aw": "jéga",
+          "zona_visual": "Vivienda completa",
+          "interaccion": "tocar_region",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "puerta",
+          "aw": "wáiti",
+          "zona_visual": "Puerta de madera abierta a la derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "cama",
+          "aw": "pegák",
+          "zona_visual": "Cama bajo el mosquitero a la izquierda",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "canasta",
+          "aw": "chagkín",
+          "zona_visual": "Canasta grande al frente a la izquierda",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "mesa",
+          "aw": "patasá yútai",
+          "zona_visual": "Mesa central",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Forma descriptiva: confirmar naturalidad en Nazareth.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "taza",
+          "aw": "shikiká umutái",
+          "zona_visual": "Taza sobre la mesa",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Expresión descriptiva: confirmar equivalencia de taza.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "plato",
+          "aw": "pingí yújmak egkeg yutai",
+          "zona_visual": "Plato sobre la mesa",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Descripción, no sustantivo corto; revisar con docente.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "fuego",
+          "aw": "jíi",
+          "zona_visual": "Fuego encendido bajo la olla",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "olla",
+          "aw": "apách ichínak",
+          "zona_visual": "Olla oscura metálica sobre el fogón",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "Término descriptivo del diccionario para olla, confirmar uso local.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "hamaca",
+          "aw": null,
+          "zona_visual": "Hamaca de colores colgada en la pared",
+          "interaccion": "tocar",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "asiento",
+          "aw": null,
+          "zona_visual": "Banco redondo a la derecha de la mesa",
+          "interaccion": "tocar",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Mi casa",
+        "Busco los objetos",
+        "En la cocina",
+        "¿Dónde está?"
+      ],
+      "requiere_complemento": "No se necesitan imágenes nuevas para los 9 primeros objetos; hamaca y banco necesitan traducción concreta validada antes de usarlos en preguntas awajún.",
+      "asset": "assets/mila/unidades/escenarios/u04.png",
+      "imagen_fuente": "la_casa_amazónica_de_mila.png",
+      "sha256": "14d31437aeb132ec53a8fd4cea74270b9df3f78ca9967f82615061a3638d7662",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U05",
+      "titulo": "Números y cantidades",
+      "imagen": "escena_amazónica_para_contar_y_aprender.png",
+      "meta": "Contar grupos distinguibles y relacionar cantidades del 1 al 5.",
+      "vocab": [
+        {
+          "es": "uno",
+          "aw": "makichik",
+          "zona_visual": "Una canasta central o un niño señalando un dedo",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "numeracion_uniciencia",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "dos",
+          "aw": "jimag",
+          "zona_visual": "Dos tazas en el centro de la mesa",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "numeracion_uniciencia",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "tres",
+          "aw": "kampatum",
+          "zona_visual": "Tres guacamayos sobre rama o tres peces sobre hoja",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "numeracion_uniciencia",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "cuatro",
+          "aw": "ipak usumat",
+          "zona_visual": "Cuatro flores rojas colocadas en la hoja de abajo a la izquierda",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "numeracion_uniciencia",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "cinco",
+          "aw": "makichik uwejan amua",
+          "zona_visual": "Cinco dedos extendidos de la mano de un personaje",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "numeracion_uniciencia",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "pez",
+          "aw": "namák",
+          "zona_visual": "Tres peces sobre hoja",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "guacamayo",
+          "aw": "yúsa",
+          "zona_visual": "Tres aves sobre la rama inferior derecha",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "flor",
+          "aw": "yagkú",
+          "zona_visual": "Cuatro flores sobre hoja",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "taza",
+          "aw": "shikiká umutái",
+          "zona_visual": "Dos tazas en la mesa",
+          "interaccion": "contar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Del uno al tres",
+        "Cuatro y cinco",
+        "Contemos el entorno",
+        "¿Dónde hay más?"
+      ],
+      "requiere_complemento": "No usar el cesto de frutas para preguntas de cantidad: el número puede ser ambiguo visualmente. Para 6–10 generar en fase posterior tarjetas con cantidades exactas y verificar los numerales awajún.",
+      "asset": "assets/mila/unidades/escenarios/u05.png",
+      "imagen_fuente": "escena_amazónica_para_contar_y_aprender.png",
+      "sha256": "b09742915b172ecc5caf949a2a274f7e99cf42f545081b211feaf3c218b465d3",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U06",
+      "titulo": "Nuestra vida diaria",
+      "imagen": "nuestra_vida_diaria_en_la_amazonía.png",
+      "meta": "Reconocer acciones diarias situadas en una escena compuesta.",
+      "vocab": [
+        {
+          "es": "caminar",
+          "aw": "wekaegát",
+          "zona_visual": "Niño y niña con mochilas que caminan por camino",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "correr",
+          "aw": "tupikáut",
+          "zona_visual": "Niños que corren tras pelota en centro-izquierda",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "jugar",
+          "aw": "wasúgkamat",
+          "zona_visual": "Juego de pelota en el patio",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "sembrar",
+          "aw": "ajákmat",
+          "zona_visual": "Persona mayor y niño trabajando en sembrío centro-derecha",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "pescar",
+          "aw": "namák máu",
+          "zona_visual": "Niño recogiendo peces en red en canoa abajo derecha",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "lavar",
+          "aw": "niját",
+          "zona_visual": "Niña que lava ropa en el río abajo centro",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "beber",
+          "aw": "úmut",
+          "zona_visual": "Adulto bebiendo de recipiente arriba derecha",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "ayudar",
+          "aw": "yáit",
+          "zona_visual": "Niño colabora cargando leña abajo izquierda",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "dormir",
+          "aw": "kánut",
+          "zona_visual": "Niño acostado en cama al extremo superior izquierdo",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "comer",
+          "aw": null,
+          "zona_visual": "Familia comiendo en mesa arriba derecha",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "despertar",
+          "aw": null,
+          "zona_visual": "Niño incorporándose en cama al extremo superior izquierdo",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Así empieza mi día",
+        "Jugamos y caminamos",
+        "En el hogar y la chacra",
+        "Cuidamos y ayudamos"
+      ],
+      "requiere_complemento": "Las acciones de la composición son pequeñas en teléfonos: ofrecer zoom o tarjetas por actividad; no exigir tocar personas muy pequeñas. Los verbos del diccionario son lemas: para frases conjugadas se necesita revisión.",
+      "asset": "assets/mila/unidades/escenarios/u06.png",
+      "imagen_fuente": "nuestra_vida_diaria_en_la_amazonía.png",
+      "sha256": "ba2ec8ae7bbe3c90d97c967365cb9a5d1fe669912e4c477b5d6214cee9baed4c",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U07",
+      "titulo": "Nuestros relatos",
+      "imagen": "círculo_de_cuentos_bajo_la_luna_amazónica.png",
+      "meta": "Escuchar una narración autorizada y reconocer personajes/elementos del relato.",
+      "vocab": [
+        {
+          "es": "cuento",
+          "aw": "áujmatmau",
+          "zona_visual": "Anciano relatando a niños sentados",
+          "interaccion": "escucha_dialogo",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "escuchar",
+          "aw": "ántut",
+          "zona_visual": "Niños sentados prestando atención",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "luna",
+          "aw": "nántu",
+          "zona_visual": "Luna brillante arriba derecha",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "noche",
+          "aw": "káshi",
+          "zona_visual": "Cielo oscuro nocturno",
+          "interaccion": "tocar_region",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "fuego",
+          "aw": "jíi",
+          "zona_visual": "Fogata central",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "guacamayo",
+          "aw": "yúsa",
+          "zona_visual": "Ave grande coloreada en cielo sobre narrador",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "serpiente",
+          "aw": "dápi",
+          "zona_visual": "Serpiente ilustrada en cielo superior derecho",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "delfín",
+          "aw": "apúupu",
+          "zona_visual": "Delfín rosado en cielo como imagen evocada",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "canasta",
+          "aw": "chagkín",
+          "zona_visual": "Cesta delante del narrador",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "jaguar",
+          "aw": null,
+          "zona_visual": "Felino grande dibujado en cielo superior centro",
+          "interaccion": "tocar",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "No se debe llamar jaguar en awajún sin identificar palabra validada; imagen fantástica.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "relatar",
+          "aw": null,
+          "zona_visual": "Anciano contando con mano elevada",
+          "interaccion": "escucha_dialogo",
+          "estatus_linguistico": "traduccion_pendiente",
+          "fuente": null,
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Nos reunimos a escuchar",
+        "Los personajes del cuento",
+        "¿Qué pasó primero?",
+        "Contamos de nuevo"
+      ],
+      "requiere_complemento": "La imagen evoca un relato pero no prueba que exista una tradición concreta con estos animales. La secuencia inicio-desarrollo-final requiere 3 escenas adicionales solo cuando se apruebe una historia original o comunitaria y su uso cultural.",
+      "asset": "assets/mila/unidades/escenarios/u07.png",
+      "imagen_fuente": "círculo_de_cuentos_bajo_la_luna_amazónica.png",
+      "sha256": "5955847f336d75a489deebdd662992f3c1779483d016592766f431802e9f406f",
+      "alto_px": 941,
+      "ancho_px": 1672
+    },
+    {
+      "id": "U08",
+      "titulo": "La gran aventura",
+      "imagen": "aventura_y_celebración_junto_al_río.png",
+      "meta": "Integrar aprendizajes y cerrar recorrido con desafíos variados.",
+      "vocab": [
+        {
+          "es": "amigo/a",
+          "aw": "ámik",
+          "zona_visual": "Dos niños saludándose en el centro",
+          "interaccion": "repaso_dialogo",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "familia",
+          "aw": "pataá",
+          "zona_visual": "Grupo familiar junto a la casa",
+          "interaccion": "repaso_grupo",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "casa",
+          "aw": "jéga",
+          "zona_visual": "Vivienda junto al río",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "canoa",
+          "aw": "kánu",
+          "zona_visual": "Canoa grande en el primer plano derecho",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "río",
+          "aw": "namák",
+          "zona_visual": "Agua bajo la canoa",
+          "interaccion": "tocar_region",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "No usar junto con pez sin contexto.",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "flor",
+          "aw": "yagkú",
+          "zona_visual": "Flores rosadas y rojas del extremo izquierdo",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "mariposa",
+          "aw": "wámpishuk",
+          "zona_visual": "Mariposa en parte inferior izquierda",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "fruta",
+          "aw": "yujág",
+          "zona_visual": "Cesta y frutas cerca de la casa",
+          "interaccion": "tocar",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "caminar",
+          "aw": "wekaegát",
+          "zona_visual": "Personajes caminando por sendero",
+          "interaccion": "identificar_accion",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "",
+          "requiere_validacion_comunitaria": true
+        },
+        {
+          "es": "ayudar",
+          "aw": "yáit",
+          "zona_visual": "Escena de trabajo colaborativo con canoa",
+          "interaccion": "repaso_dialogo",
+          "estatus_linguistico": "documentado_por_validar",
+          "fuente": "diccionario",
+          "nota": "El verbo ayudar necesita un relato específico, no se deduce solo de proximidad.",
+          "requiere_validacion_comunitaria": true
+        }
+      ],
+      "frases": [],
+      "lecciones": [
+        "Regresamos a la comunidad",
+        "Reencuentro con amigos",
+        "Aventura del río",
+        "Celebración final"
+      ],
+      "requiere_complemento": "No introducir diez palabras nuevas: es repaso de conceptos de U01 a U07; medir transferencia de conocimiento.",
+      "asset": "assets/mila/unidades/escenarios/u08.png",
+      "imagen_fuente": "aventura_y_celebración_junto_al_río.png",
+      "sha256": "cc050d7353fc783891b51b2fa08f7abc53056118dd75dea6c3f0e44b4f8e4208",
+      "alto_px": 941,
+      "ancho_px": 1672
+    }
+  ]
+}

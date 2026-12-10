@@ -1,0 +1,34 @@
+# PROMPT ÚNICO PARA CODEX — MILA, 8 UNIDADES VINCULADAS A SUS 8 IMÁGENES
+
+Inspecciona mi proyecto Flutter/Dart existente. Este paquete no es una app autónoma: es contenido didáctico y 8 fondos ilustrados originales, más los tres complementos ya generados de U01.
+
+Lee antes de tocar código:
+- `curriculo_visual_8_unidades.json`
+- `docs/GUIA_VISUAL_Y_VOCABULARIO.md`
+
+OBJETIVO: reorganizar el módulo Aprender en ocho unidades de cuatro lecciones, reutilizando componentes, sin rehacer el proyecto ni romper funciones. No debes reemplazar la identidad de Mila ni las ilustraciones existentes: conservar exactamente los archivos de este kit.
+
+REGLA MÁS IMPORTANTE: cada palabra evaluada debe corresponder a un OBJETO O ACCIÓN VISIBLE en la imagen exacta especificada por el manifest. No hagas preguntas visuales sobre palabras que no se pueden reconocer en la escena. No asumas parentesco por el aspecto físico; la narración debe presentar a las personas como madre, padre, abuela, abuelo, etc.
+
+MECÁNICA POR LECCIÓN: (a) Mila presenta 3-5 palabras/expresiones y su equivalente español; (b) el usuario toca un objeto visible, una acción identificable o elige un diálogo según el tipo de entrada; (c) retroalimentación con sprite auténtico de Mila; (d) repaso variado de vocabulario anterior; (e) persistir progreso por perfil existente. Evita tres clics = unidad completa; permite varios desafíos sobre el mismo fondo.
+
+CONDICIONES TÉCNICAS:
+1. Usa Flutter/Dart. Registro de unidades y lecciones por JSON, no hardcodees miles de pantallas.
+2. No sobrescribas pubspec.yaml sin inspección; incluye solo las rutas reales de assets copiadas, compatibles con Flutter.
+3. Zona de clic basada en coordenadas normalizadas y transformadas correctamente si el fondo usa BoxFit.contain / cover; prueba redimensionando Windows y Android. No uses la zona visual del JSON como coordenada automática: hay que dibujar manualmente la región y comprobarla.
+4. Tocar objetivos mínimos de 48dp; objetos pequeños deben tener zoom / elección por tarjetas.
+5. Respeta perfiles, datos locales/SQLite, el resto de módulos, biblioteca de assets y animaciones. No resetees progreso.
+6. Si una traducción dice `traduccion_pendiente`, NO inventes awajún: úsala solo como distractor visual de exploración no evaluada o deja el desafío pendiente de validación.
+7. Una entrada `frase_previa_por_validar` no se puede tratar como respuesta lingüística certificada; permite solo práctica provisional y señalización interna hasta revisión.
+8. Para U05, validar matemáticamente el conteo de los objetos (2 tazas, 3 guacamayos, 3 peces, 4 flores, 1 canasta); NO inferir conteo de frutas sin comprobarlo.
+9. La imagen U07 es una ilustración de ambiente, no autentifica ningún relato cultural; esperar guion autorizado antes de calificar comprensión narrativa.
+10. Los escenarios generados contienen una guía ilustrada similar a Mila. Preserva el sprite ORIGINAL aprobado como guía interactiva; no generes ni sustituyas una nueva Mila diferente. Si aparecen duplicaciones de personajes, propón corrección separada, no alteres assets aprobados sin permiso.
+11. Si el módulo de voz está integrado, solo conectar grabación/reproducción; NO simular evaluación de pronunciación ni usar reconocimiento en español como awajún.
+
+ENTREGAS:
+A. Vistas U01-U08 en navegación, sin falsas etiquetas de «completo» para lecciones que aún no están implementadas.
+B. Implementa primero U01-U03 con actividades realmente funcionales y expandibles. Para las demás, crea el catálogo y escenas con navegación de demostración coherente, sin simular actividades terminadas.
+C. Sistema reutilizable para 'buscar objeto', 'seleccionar acción', 'contar' y 'completar diálogo'.
+D. Informe detallado: qué quedó implementado, qué requiere corpus/validación/imagenes adicionales, y pruebas realizadas. Ejecuta flutter pub get, flutter analyze, flutter test, flutter run -d windows si el entorno lo permite, sin inventar resultados.
+
+MANTENER OBLIGATORIAMENTE: bienvenida, mapa de aventuras, colores, estilo madera/crema, diseño original de Mila, MJ01, MJ02, perfiles y progreso offline. NO borrar, reiniciar, sobrescribir ni migrar destructivamente.

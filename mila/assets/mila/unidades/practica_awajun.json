@@ -1,0 +1,1250 @@
+{
+  "U02": {
+    "terminos": [
+      {
+        "id": "escuela",
+        "text_awajun": "Ayamtai",
+        "translation_es": "Escuela",
+        "source_url": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11943",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "docente",
+        "text_awajun": "Jintinkagtin",
+        "translation_es": "Docente",
+        "source_url": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11943",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "niño/a",
+        "text_awajun": "Papíjam",
+        "translation_es": "Alumno",
+        "source_url": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11943",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "inicio",
+        "text_awajun": "Yamai unuimagtatji.",
+        "translation_es": "Ahora vamos a aprender.",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "respuesta",
+        "text_awajun": "Ayú jintínkagtinu.",
+        "translation_es": "Está bien, docente.",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "despedida",
+        "text_awajun": "Ajum wainiami.",
+        "translation_es": "Hasta luego.",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "gracias",
+        "text_awajun": "Seé.",
+        "translation_es": "Gracias.",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "saludo",
+        "text_awajun": "Jintinkajtinú tsawájumek.",
+        "translation_es": "Buenos días, docente.",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "saludoDoc",
+        "text_awajun": "Tsawájujmek.",
+        "translation_es": "Buenos días, alumnos.",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "voluntario",
+        "text_awajun": "¿Nígki jiinmain awak?",
+        "translation_es": "¿Hay voluntario?",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "voluntarioSi",
+        "text_awajun": "Nigki jiinmain awai.",
+        "translation_es": "Hay un voluntario.",
+        "source_url": "https://es.scribd.com/presentation/797607874/Leccion-3",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "puerta",
+        "text_awajun": "Wáiti",
+        "translation_es": "Puerta",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "madre",
+        "text_awajun": "Dukug",
+        "translation_es": "Madre",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "escuela": [0.6575, 0.05778, 0.3425, 0.24],
+      "docente": [0.7175, 0.28888888888888886, 0.1, 0.39555555555555555],
+      "niño/a": [0.8475, 0.4177777777777778, 0.135, 0.3022222222222222],
+      "madre": [0.4425, 0.3688888888888889, 0.13, 0.2],
+      "puerta": [0.85, 0.29333, 0.1225, 0.48]
+    },
+    "escenas_vocabulario": {"puerta": "u04"},
+    "contexto": {
+      "madre": "En esta historia, Mila presenta a la madre detrás de la niña.",
+      "puerta": "Observa la puerta de madera en la escena de la vivienda."
+    },
+    "lecciones": {
+      "3": {
+        "titulo": "Mi escuela",
+        "vocabulario": [
+          "escuela",
+          "docente",
+          "niño/a",
+          "inicio",
+          "respuesta",
+          "despedida",
+          "gracias",
+          "saludo",
+          "saludoDoc",
+          "voluntario",
+          "voluntarioSi",
+          "puerta",
+          "madre"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "inicio",
+            "correct_answer_id": "respuesta",
+            "opciones": [
+              "respuesta",
+              "despedida",
+              "gracias"
+            ],
+            "hablante": "docente",
+            "interlocutor": "niño/a",
+            "dialogo": "aula"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "saludo",
+            "correct_answer_id": "saludoDoc",
+            "opciones": [
+              "saludoDoc",
+              "respuesta",
+              "gracias"
+            ],
+            "hablante": "niño/a",
+            "interlocutor": "docente",
+            "dialogo": "aula"
+          },
+          {
+            "tipo": "escena",
+            "pregunta": "escuela",
+            "correct_answer_id": "escuela",
+            "opciones": [
+              "escuela",
+              "docente",
+              "niño/a"
+            ]
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "voluntario",
+            "correct_answer_id": "voluntarioSi",
+            "opciones": [
+              "voluntarioSi",
+              "respuesta",
+              "despedida"
+            ],
+            "hablante": "docente",
+            "interlocutor": "niño/a"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "inicio",
+            "correct_answer_id": "respuesta",
+            "opciones": [
+              "respuesta",
+              "despedida",
+              "gracias"
+            ],
+            "hablante": "docente",
+            "interlocutor": "niño/a",
+            "dialogo": "aula",
+            "repaso": true
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "saludo",
+            "correct_answer_id": "saludoDoc",
+            "opciones": [
+              "saludoDoc",
+              "respuesta",
+              "gracias"
+            ],
+            "hablante": "niño/a",
+            "interlocutor": "docente",
+            "dialogo": "aula",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U01": {
+    "terminos": [
+      {
+        "id": "como",
+        "text_awajun": "Wajuk pujame?",
+        "translation_es": "¿Cómo estás?",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "bien",
+        "text_awajun": "Maak pujajai",
+        "translation_es": "Estoy bien",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "nombre",
+        "text_awajun": "Amina daagmish yaita?",
+        "translation_es": "¿Cómo te llamas?",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "presentacion",
+        "text_awajun": "Mina daájuk [NOMBRE]",
+        "translation_es": "Mi nombre es [NOMBRE]",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "despedida",
+        "text_awajun": "Ajum wainiami",
+        "translation_es": "Hasta luego",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "see",
+        "text_awajun": "Seé",
+        "translation_es": "Gracias",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "saludo",
+        "text_awajun": "Tsawaájumek",
+        "translation_es": "Buen día",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "buenDia",
+        "text_awajun": "Tsawaágjai",
+        "translation_es": "Buen día",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {},
+    "lecciones": {
+      "2": {
+        "titulo": "¿Cómo estás?",
+        "vocabulario": [
+          "como",
+          "bien",
+          "nombre",
+          "presentacion",
+          "despedida",
+          "see",
+          "saludo",
+          "buenDia"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "como",
+            "correct_answer_id": "bien",
+            "opciones": [
+              "bien",
+              "despedida",
+              "see"
+            ],
+            "dialogo": "encuentro",
+            "escena": "como_estas"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "nombre",
+            "correct_answer_id": "presentacion",
+            "opciones": [
+              "presentacion",
+              "bien",
+              "despedida"
+            ],
+            "dialogo": "encuentro",
+            "escena": "presentacion"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "saludo",
+            "correct_answer_id": "buenDia",
+            "opciones": [
+              "buenDia",
+              "see",
+              "despedida"
+            ]
+          },
+          {
+            "tipo": "orden",
+            "pregunta": "saludo",
+            "correct_answer_id": "saludo",
+            "opciones": [
+              "saludo",
+              "buenDia",
+              "como"
+            ],
+            "orden": [
+              "saludo",
+              "buenDia",
+              "como"
+            ],
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U03": {
+    "terminos": [
+      {
+        "id": "arbol",
+        "text_awajun": "Númi",
+        "translation_es": "Árbol",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "canoa",
+        "text_awajun": "Kánu",
+        "translation_es": "Canoa",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "flor",
+        "text_awajun": "Yágkuj",
+        "translation_es": "Flor",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "sol",
+        "text_awajun": "Étsa",
+        "translation_es": "Sol",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "piedra",
+        "text_awajun": "Káya",
+        "translation_es": "Piedra",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "pez",
+        "text_awajun": "Namak",
+        "translation_es": "Pez",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "que",
+        "text_awajun": "¿Wajimpaita?",
+        "translation_es": "¿Qué es?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "arbol": [0, 0, 0.275, 0.4],
+      "canoa": [0.5825, 0.47555555555555556, 0.235, 0.1511111111111111],
+      "flor": [0.01, 0.7155555555555555, 0.1375, 0.24888888888888888],
+      "sol": [0.7775, 0, 0.135, 0.21333333333333335],
+      "piedra": [0.5925, 0.84, 0.1725, 0.16],
+      "pez": [0.7125, 0.68, 0.1575, 0.14666666666666667]
+    },
+    "lecciones": {
+      "1": {
+        "titulo": "Descubrimos el bosque",
+        "vocabulario": [
+          "arbol",
+          "canoa",
+          "flor",
+          "sol",
+          "piedra",
+          "pez",
+          "que"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "canoa",
+            "opciones": [
+              "canoa",
+              "arbol",
+              "flor"
+            ],
+            "visual_target_id": "canoa"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "arbol",
+            "opciones": [
+              "arbol",
+              "canoa",
+              "piedra"
+            ],
+            "visual_target_id": "arbol"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "flor",
+            "opciones": [
+              "flor",
+              "arbol",
+              "canoa"
+            ],
+            "visual_target_id": "flor"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "canoa",
+            "opciones": [
+              "canoa",
+              "arbol",
+              "flor"
+            ],
+            "visual_target_id": "canoa",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U04": {
+    "terminos": [
+      {
+        "id": "casa",
+        "text_awajun": "Jéga",
+        "translation_es": "Casa",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "puerta",
+        "text_awajun": "Wáiti",
+        "translation_es": "Puerta",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "canasta",
+        "text_awajun": "Chagkín",
+        "translation_es": "Canasta",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "fuego",
+        "text_awajun": "Jíi",
+        "translation_es": "Fuego",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "cama",
+        "text_awajun": "Pegák",
+        "translation_es": "Cama",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "que",
+        "text_awajun": "¿Wajimpaita?",
+        "translation_es": "¿Qué es?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "casa": [0.17, 0.022222222222222223, 0.82, 0.9022222222222223],
+      "puerta": [0.85, 0.29333333333333333, 0.1225, 0.48],
+      "canasta": [0.2625, 0.5377777777777778, 0.0975, 0.19111111111111112],
+      "fuego": [0.745, 0.5111111111111111, 0.105, 0.11555555555555555],
+      "cama": [0.2625, 0.29333333333333333, 0.2, 0.28]
+    },
+    "lecciones": {
+      "1": {
+        "titulo": "Mi casa",
+        "vocabulario": [
+          "casa",
+          "puerta",
+          "canasta",
+          "fuego",
+          "cama",
+          "que"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "casa",
+            "opciones": [
+              "casa",
+              "puerta",
+              "canasta"
+            ],
+            "visual_target_id": "casa"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "puerta",
+            "opciones": [
+              "puerta",
+              "casa",
+              "fuego"
+            ],
+            "visual_target_id": "puerta"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "fuego",
+            "opciones": [
+              "fuego",
+              "cama",
+              "canasta"
+            ],
+            "visual_target_id": "fuego"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "puerta",
+            "opciones": [
+              "puerta",
+              "casa",
+              "fuego"
+            ],
+            "visual_target_id": "puerta",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U05": {
+    "terminos": [
+      {
+        "id": "uno",
+        "text_awajun": "Makichik",
+        "translation_es": "Uno",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "dos",
+        "text_awajun": "Jimag",
+        "translation_es": "Dos",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "tres",
+        "text_awajun": "Kampatum",
+        "translation_es": "Tres",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "cuatro",
+        "text_awajun": "Ipak usumat",
+        "translation_es": "Cuatro",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "cinco",
+        "text_awajun": "Makichik uwejan amua",
+        "translation_es": "Cinco",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "cuantos",
+        "text_awajun": "¿Wajupaita?",
+        "translation_es": "¿Cuántos?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "uno": [0.1975, 0.35555555555555557, 0.1175, 0.21333333333333335],
+      "dos": [0.33, 0.4088888888888889, 0.125, 0.15555555555555556],
+      "tres": [0.4775, 0.4177777777777778, 0.185, 0.15555555555555556],
+      "cuatro": [0.23, 0.7644444444444445, 0.1375, 0.19111111111111112]
+    },
+    "lecciones": {
+      "3": {
+        "titulo": "Contemos el entorno",
+        "vocabulario": [
+          "uno",
+          "dos",
+          "tres",
+          "cuatro",
+          "cinco",
+          "cuantos"
+        ],
+        "actividades": [
+          {
+            "tipo": "conteo",
+            "pregunta": "cuantos",
+            "correct_answer_id": "dos",
+            "opciones": [
+              "dos",
+              "uno",
+              "tres"
+            ],
+            "visual_target_id": "dos"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "cuantos",
+            "correct_answer_id": "tres",
+            "opciones": [
+              "tres",
+              "dos",
+              "cuatro"
+            ],
+            "visual_target_id": "tres"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "cuantos",
+            "correct_answer_id": "cuatro",
+            "opciones": [
+              "cuatro",
+              "tres",
+              "uno"
+            ],
+            "visual_target_id": "cuatro"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "cuantos",
+            "correct_answer_id": "dos",
+            "opciones": [
+              "dos",
+              "uno",
+              "tres"
+            ],
+            "visual_target_id": "dos",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U06": {
+    "terminos": [
+      {
+        "id": "caminar",
+        "text_awajun": "Wekaegát",
+        "translation_es": "Caminar",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "correr",
+        "text_awajun": "Tupikáut",
+        "translation_es": "Correr",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "jugar",
+        "text_awajun": "Wasúgkamat",
+        "translation_es": "Jugar",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "sembrar",
+        "text_awajun": "Ajákmat",
+        "translation_es": "Sembrar",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "lavar",
+        "text_awajun": "Niját",
+        "translation_es": "Lavar",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "beber",
+        "text_awajun": "Úmut",
+        "translation_es": "Beber",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "caminar": [0.355, 0.13333333333333333, 0.15, 0.24444444444444444],
+      "correr": [0.22, 0.38666666666666666, 0.17, 0.22666666666666666],
+      "jugar": [0.38, 0.39111111111111113, 0.1225, 0.2311111111111111],
+      "sembrar": [0.6225, 0.3688888888888889, 0.23, 0.24444444444444444],
+      "lavar": [0.425, 0.6266666666666667, 0.1875, 0.32],
+      "beber": [0.895, 0.08444444444444445, 0.105, 0.29777777777777775]
+    },
+    "lecciones": {
+      "2": {
+        "titulo": "Jugamos y caminamos",
+        "vocabulario": [
+          "caminar",
+          "correr",
+          "jugar",
+          "sembrar",
+          "lavar",
+          "beber"
+        ],
+        "actividades": [
+          {
+            "tipo": "accion",
+            "pregunta": "caminar",
+            "correct_answer_id": "caminar",
+            "opciones": [
+              "caminar",
+              "sembrar",
+              "lavar"
+            ]
+          },
+          {
+            "tipo": "accion",
+            "pregunta": "correr",
+            "correct_answer_id": "correr",
+            "opciones": [
+              "correr",
+              "lavar",
+              "beber"
+            ]
+          },
+          {
+            "tipo": "accion",
+            "pregunta": "jugar",
+            "correct_answer_id": "jugar",
+            "opciones": [
+              "jugar",
+              "caminar",
+              "sembrar"
+            ]
+          },
+          {
+            "tipo": "accion",
+            "pregunta": "lavar",
+            "correct_answer_id": "lavar",
+            "opciones": [
+              "lavar",
+              "sembrar",
+              "beber"
+            ],
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U07": {
+    "terminos": [
+      {
+        "id": "relato",
+        "text_awajun": "Áujmatmau",
+        "translation_es": "Relato o cuento",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "escuchar",
+        "text_awajun": "Ántut",
+        "translation_es": "Escuchar",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "luna",
+        "text_awajun": "Nántu",
+        "translation_es": "Luna",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "fuego",
+        "text_awajun": "Jíi",
+        "translation_es": "Fuego",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "serpiente",
+        "text_awajun": "Dápi",
+        "translation_es": "Serpiente",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "que",
+        "text_awajun": "¿Wajimpaita?",
+        "translation_es": "¿Qué es?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "relato": [0.3525, 0.28888888888888886, 0.28, 0.4666666666666667],
+      "escuchar": [0.66, 0.40444444444444444, 0.21, 0.3688888888888889],
+      "luna": [0.8225, 0, 0.105, 0.17777777777777778],
+      "fuego": [0.4225, 0.6177777777777778, 0.18, 0.26666666666666666],
+      "serpiente": [0.6325, 0.18666666666666668, 0.2025, 0.21333333333333335]
+    },
+    "lecciones": {
+      "1": {
+        "titulo": "Nos reunimos a escuchar",
+        "vocabulario": [
+          "relato",
+          "escuchar",
+          "luna",
+          "fuego",
+          "serpiente",
+          "que"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "luna",
+            "opciones": [
+              "luna",
+              "fuego",
+              "serpiente"
+            ],
+            "visual_target_id": "luna"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "fuego",
+            "opciones": [
+              "fuego",
+              "luna",
+              "serpiente"
+            ],
+            "visual_target_id": "fuego"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "serpiente",
+            "opciones": [
+              "serpiente",
+              "fuego",
+              "luna"
+            ],
+            "visual_target_id": "serpiente",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  },
+  "U08": {
+    "terminos": [
+      {
+        "id": "como",
+        "text_awajun": "Wajuk pujame?",
+        "translation_es": "¿Cómo estás?",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "bien",
+        "text_awajun": "Maak pujajai",
+        "translation_es": "Estoy bien",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "nombre",
+        "text_awajun": "Amina daagmish yaita?",
+        "translation_es": "¿Cómo te llamas?",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "presentacion",
+        "text_awajun": "Mina daájuk [NOMBRE]",
+        "translation_es": "Mi nombre es [NOMBRE]",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "despedida",
+        "text_awajun": "Ajum wainiami",
+        "translation_es": "Hasta luego",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "see",
+        "text_awajun": "Seé",
+        "translation_es": "Gracias",
+        "source_url": "https://culturaawajun.blogspot.com/2015/09/leccion-2-saludos-frases-y-vocabulario.html",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "arbol",
+        "text_awajun": "Númi",
+        "translation_es": "Árbol",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "canoa",
+        "text_awajun": "Kánu",
+        "translation_es": "Canoa",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "flor",
+        "text_awajun": "Yágkuj",
+        "translation_es": "Flor",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "casa",
+        "text_awajun": "Jéga",
+        "translation_es": "Casa",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "puerta",
+        "text_awajun": "Wáiti",
+        "translation_es": "Puerta",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "canasta",
+        "text_awajun": "Chagkín",
+        "translation_es": "Canasta",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "uno",
+        "text_awajun": "Makichik",
+        "translation_es": "Uno",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "dos",
+        "text_awajun": "Jimag",
+        "translation_es": "Dos",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "tres",
+        "text_awajun": "Kampatum",
+        "translation_es": "Tres",
+        "source_url": "https://www.caaap.org.pe/Libros/2021/Diccionario-Awajun-Castellano-2020.pdf",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "que",
+        "text_awajun": "¿Wajimpaita?",
+        "translation_es": "¿Qué es?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      },
+      {
+        "id": "cuantos",
+        "text_awajun": "¿Wajupaita?",
+        "translation_es": "¿Cuántos?",
+        "source_url": "https://repositorio.cmp.org.pe/bitstream/handle/20.500.12971/51/ManualSemiologiaEnAwajun.pdf?isAllowed=y&sequence=1",
+        "validation_status": "documentado_pendiente_validacion",
+        "allowed_for_demo": true,
+        "audio_reference_path": null
+      }
+    ],
+    "regiones": {
+      "canoa": [0.5825, 0.47555555555555556, 0.235, 0.1511111111111111],
+      "casa": [0.17, 0.022222222222222223, 0.82, 0.9022222222222223],
+      "dos": [0.33, 0.4088888888888889, 0.125, 0.15555555555555556]
+    },
+    "escenas_vocabulario": {"canoa": "u03", "casa": "u04", "dos": "u05"},
+    "lecciones": {
+      "3": {
+        "titulo": "Aventura del río",
+        "vocabulario": [
+          "como",
+          "bien",
+          "nombre",
+          "presentacion",
+          "despedida",
+          "see",
+          "arbol",
+          "canoa",
+          "flor",
+          "casa",
+          "puerta",
+          "canasta",
+          "uno",
+          "dos",
+          "tres",
+          "que",
+          "cuantos"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "como",
+            "correct_answer_id": "bien",
+            "opciones": [
+              "bien",
+              "despedida",
+              "see"
+            ],
+            "dialogo": "encuentro",
+            "escena": "como_estas"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "nombre",
+            "correct_answer_id": "presentacion",
+            "opciones": [
+              "presentacion",
+              "bien",
+              "despedida"
+            ],
+            "dialogo": "encuentro",
+            "escena": "presentacion"
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "canoa",
+            "opciones": [
+              "canoa",
+              "arbol",
+              "flor"
+            ],
+            "visual_target_id": "canoa",
+            "escena": "u03",
+            "repaso": true
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "que",
+            "correct_answer_id": "casa",
+            "opciones": [
+              "casa",
+              "puerta",
+              "canasta"
+            ],
+            "visual_target_id": "casa",
+            "escena": "u04",
+            "repaso": true
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "cuantos",
+            "correct_answer_id": "dos",
+            "opciones": [
+              "dos",
+              "uno",
+              "tres"
+            ],
+            "visual_target_id": "dos",
+            "escena": "u05",
+            "repaso": true
+          }
+        ]
+      }
+    }
+  }
+}

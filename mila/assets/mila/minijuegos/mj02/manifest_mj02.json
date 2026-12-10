@@ -1,0 +1,44 @@
+{
+  "package_id": "mila_mj02_codex_v1",
+  "minigame_id": "mj02",
+  "title_es": "Conversaciones con Mila",
+  "status": "visual_y_contenido_provisional",
+  "missions": [
+    {
+      "mission_id": "mj02_m01",
+      "title_es": "Nos saludamos",
+      "data_asset": "assets/mila/minijuegos/mj02/dialogos/mj02_m01.json",
+      "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m01_camino.png"
+    },
+    {
+      "mission_id": "mj02_m02",
+      "title_es": "Nos conocemos",
+      "data_asset": "assets/mila/minijuegos/mj02/dialogos/mj02_m02.json",
+      "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m02_vivienda.png"
+    },
+    {
+      "mission_id": "mj02_m03",
+      "title_es": "Nos despedimos",
+      "data_asset": "assets/mila/minijuegos/mj02/dialogos/mj02_m03.json",
+      "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m03_ribera.png"
+    }
+  ],
+  "poses": {
+    "saluda": "assets/mila/minijuegos/mj02/personajes/saluda.png",
+    "habla": "assets/mila/minijuegos/mj02/personajes/habla.png",
+    "escucha": "assets/mila/minijuegos/mj02/personajes/escucha.png",
+    "feliz": "assets/mila/minijuegos/mj02/personajes/feliz.png"
+  },
+  "animation_frame_paths": {
+    "saludar": "assets/mila/minijuegos/mj02/animaciones/saludar/",
+    "hablar": "assets/mila/minijuegos/mj02/animaciones/hablar/",
+    "celebrar": "assets/mila/minijuegos/mj02/animaciones/celebrar/"
+  },
+  "ui_assets_optional": {
+    "bubble": "assets/mila/minijuegos/mj02/ui/burbuja_dialogo_sin_texto.png",
+    "panel": "assets/mila/minijuegos/mj02/ui/panel_dialogo_sin_texto.png",
+    "banner": "assets/mila/minijuegos/mj02/ui/banner_mision_sin_texto.png"
+  },
+  "license_note": "Conservar atribución de recursos existentes del proyecto y validar derechos antes de distribuir.",
+  "language_note": "Todas las expresiones awajún son provisionales; revisión por hablantes de Nazareth antes de publicación."
+}

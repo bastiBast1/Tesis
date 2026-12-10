@@ -1,0 +1,149 @@
+{
+  "mission_id": "MJ01-M01",
+  "scene_asset": "assets/mila/minijuegos/mj01/mj01_m01_bosque.png",
+  "scene_pixel_width": 1672,
+  "scene_pixel_height": 941,
+  "coordinates": "normalized_0_to_1",
+  "interaction_mode": "tap_on_artwork_not_icons",
+  "notes": "Puntos propuestos; calibrar superposicion visual en Windows y Android. No dibujar contornos en produccion.",
+  "hotspots": [
+    {
+      "id": "arbol_grande",
+      "label_es": "Árbol grande",
+      "polygons": [
+        [
+          [
+            0.04,
+            0.008
+          ],
+          [
+            0.63,
+            0.008
+          ],
+          [
+            0.56,
+            0.16
+          ],
+          [
+            0.45,
+            0.27
+          ],
+          [
+            0.28,
+            0.32
+          ],
+          [
+            0.14,
+            0.29
+          ],
+          [
+            0.04,
+            0.22
+          ]
+        ],
+        [
+          [
+            0.145,
+            0.13
+          ],
+          [
+            0.31,
+            0.13
+          ],
+          [
+            0.32,
+            0.36
+          ],
+          [
+            0.39,
+            0.64
+          ],
+          [
+            0.08,
+            0.65
+          ],
+          [
+            0.135,
+            0.49
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "canoa",
+      "label_es": "Canoa",
+      "polygons": [
+        [
+          [
+            0.596,
+            0.525
+          ],
+          [
+            0.666,
+            0.537
+          ],
+          [
+            0.809,
+            0.598
+          ],
+          [
+            0.863,
+            0.606
+          ],
+          [
+            0.852,
+            0.686
+          ],
+          [
+            0.707,
+            0.684
+          ],
+          [
+            0.63,
+            0.64
+          ],
+          [
+            0.6,
+            0.587
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "flor_roja",
+      "label_es": "Flor roja",
+      "polygons": [
+        [
+          [
+            0.142,
+            0.655
+          ],
+          [
+            0.2,
+            0.651
+          ],
+          [
+            0.223,
+            0.715
+          ],
+          [
+            0.213,
+            0.774
+          ],
+          [
+            0.152,
+            0.787
+          ],
+          [
+            0.126,
+            0.747
+          ],
+          [
+            0.117,
+            0.698
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "mission_id": "mj02_m03",
+  "minigame_id": "mj02",
+  "title_es": "Nos despedimos",
+  "subtitle_es": "Cortesía y despedidas",
+  "locale_source": "agr",
+  "locale_support": "es-PE",
+  "text_review_status": "PROVISIONAL_VALIDACION_NAZARETH_PENDIENTE",
+  "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m03_ribera.png",
+  "intro_es": "Junto al río, Mila te enseña a agradecer y despedirte.",
+  "outro_es": "¡Misión completada! Aprendiste a agradecer, responder y despedirte.",
+  "progress_total": 3,
+  "initial_translation_visible": true,
+  "allow_hide_translation_on_replay": true,
+  "audio_enabled": false,
+  "speech_recognition_enabled": false,
+  "requires_internet": false,
+  "bonus_expression": [
+    {
+      "awajun": "Tsagkujtujta",
+      "spanish": "Disculpe (uso por validar)",
+      "status": "provisional_no_evaluado"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "agradecer",
+      "type": "teach_then_choice",
+      "mila_pose": "saluda",
+      "teach": {
+        "awajun_text": "See",
+        "spanish_text": "Gracias",
+        "narration_es": "Aprendemos una expresión de agradecimiento.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Cuál es el significado de «See»?",
+        "choice_kind": "spanish",
+        "choices": [
+          {
+            "id": "gracias",
+            "awajun_text": null,
+            "spanish_text": "Gracias"
+          },
+          {
+            "id": "saludo",
+            "awajun_text": null,
+            "spanish_text": "Saludo"
+          },
+          {
+            "id": "adios",
+            "awajun_text": null,
+            "spanish_text": "Hasta luego"
+          }
+        ],
+        "correct_choice_id": "gracias",
+        "hint_es": "Se utiliza al agradecer.",
+        "correct_feedback_es": "¡Muy bien! Reconociste cómo agradecer.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "responder_gracias",
+      "type": "teach_then_choice",
+      "mila_pose": "escucha",
+      "teach": {
+        "awajun_text": "Atsa wajinmagki",
+        "spanish_text": "No hay de qué",
+        "narration_es": "Podemos responder a un agradecimiento.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "Si Mila dice «See», ¿cómo responderías «No hay de qué»?",
+        "choice_kind": "awajun",
+        "choices": [
+          {
+            "id": "despedida",
+            "awajun_text": "Ajum wainiami",
+            "spanish_text": "Hasta luego"
+          },
+          {
+            "id": "respuesta",
+            "awajun_text": "Atsa wajinmagki",
+            "spanish_text": "No hay de qué"
+          },
+          {
+            "id": "saludo",
+            "awajun_text": "Pujamek",
+            "spanish_text": "Saludo"
+          }
+        ],
+        "correct_choice_id": "respuesta",
+        "hint_es": "Busca la expresión que responde a un agradecimiento.",
+        "correct_feedback_es": "¡Correcto! Es una respuesta de cortesía.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "despedida",
+      "type": "teach_then_choice",
+      "mila_pose": "saluda",
+      "teach": {
+        "awajun_text": "Ajum wainiami",
+        "spanish_text": "Hasta luego",
+        "narration_es": "Es momento de despedirnos.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Qué expresión usarías para decir «Hasta luego»?",
+        "choice_kind": "awajun",
+        "choices": [
+          {
+            "id": "agradecer",
+            "awajun_text": "See",
+            "spanish_text": "Gracias"
+          },
+          {
+            "id": "preguntar",
+            "awajun_text": "Yaita dagmesh?",
+            "spanish_text": "¿Cómo te llamas?"
+          },
+          {
+            "id": "despedida",
+            "awajun_text": "Ajum wainiami",
+            "spanish_text": "Hasta luego"
+          }
+        ],
+        "correct_choice_id": "despedida",
+        "hint_es": "Es la expresión que acabamos de aprender para despedirnos.",
+        "correct_feedback_es": "¡Excelente! Mila se despide de ti.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    }
+  ]
+}

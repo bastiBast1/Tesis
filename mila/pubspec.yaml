@@ -38,6 +38,7 @@ dependencies:
   drift: ^2.35.4
 
   path: ^1.9.1
+  audioplayers: 6.8.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -71,6 +72,20 @@ flutter:
     - assets/mila/animaciones/hablar/
     - assets/mila/animaciones/celebrar/
     - assets/mila/animaciones/saludar_cuerpo_completo/
+    - assets/mila/audio/
+    - assets/mila/matematica/
+    - assets/mila/minijuegos/mj01/
+    - assets/mila/minijuegos/mj01/ui/
+    - assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/
+    - assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/
+    - assets/mila/minijuegos/mj02/manifest_mj02.json
+    - assets/mila/minijuegos/mj02/fondos/
+    - assets/mila/minijuegos/mj02/personajes/
+    - assets/mila/minijuegos/mj02/dialogos/
+    - assets/mila/unidades/practica_awajun.json
+    - assets/mila/unidades/curriculo_visual_8_unidades.json
+    - assets/mila/unidades/escenarios/
+    - assets/mila/unidades/escenarios/u01_complementos/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

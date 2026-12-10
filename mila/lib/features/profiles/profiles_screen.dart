@@ -1,10 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../adventures/adventure_motion.dart';
-
+import '../../app/mila_route.dart';
+import '../../core/widgets/adventure_widgets.dart';
 import '../../data/local/app_database.dart';
-import '../adventures/adventure_screens.dart';
-import '../adventures/adventure_widgets.dart';
+import '../animations/adventure_motion.dart';
+import '../student/adventure_screens.dart';
 
 class ProfilesScreen extends StatefulWidget {
   const ProfilesScreen({super.key, required this.database});
@@ -52,7 +52,12 @@ class _ProfilesScreenState extends State<ProfilesScreen> {
       await widget.database.selectProfile(profile.id);
       if (mounted && ModalRoute.of(context)?.isCurrent == true) {
         await Navigator.of(context).push<void>(
-          MilaRoute(builder: (_) => AdventureMenuScreen(profile: profile)),
+          MilaRoute(
+            builder: (_) => AdventureMenuScreen(
+              profile: profile,
+              database: widget.database,
+            ),
+          ),
         );
       }
     } catch (_) {

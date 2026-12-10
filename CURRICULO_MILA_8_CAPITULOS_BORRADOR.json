@@ -1,0 +1,1403 @@
+{
+  "schema_version": "1.0.0",
+  "product": "Mila",
+  "audience": "1.º y 2.º de primaria",
+  "goal": "Plataforma intercultural de aprendizaje de lengua y cultura awajún",
+  "units": [
+    {
+      "id": "U01",
+      "title": "Nos conocemos",
+      "learning_goal": "Saludar, presentarse, responder y participar en intercambios breves",
+      "lessons": [
+        {
+          "id": "U01-L01",
+          "title": "Mila me saluda",
+          "goal": "Reconocer y responder a saludos",
+          "status": "planned"
+        },
+        {
+          "id": "U01-L02",
+          "title": "¿Cómo estás?",
+          "goal": "Comprender preguntas y respuestas sobre bienestar",
+          "status": "planned"
+        },
+        {
+          "id": "U01-L03",
+          "title": "Mi nombre y mis amigos",
+          "goal": "Presentarse e identificar interlocutores",
+          "status": "planned"
+        },
+        {
+          "id": "U01-L04",
+          "title": "Mi primera conversación",
+          "goal": "Completar un diálogo guiado y repasar",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U01-V01",
+          "spanish_concept": "saludo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V02",
+          "spanish_concept": "nombre",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V03",
+          "spanish_concept": "yo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V04",
+          "spanish_concept": "tú",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V05",
+          "spanish_concept": "amigo/amiga",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V06",
+          "spanish_concept": "niño/niña",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V07",
+          "spanish_concept": "bien",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V08",
+          "spanish_concept": "gracias",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V09",
+          "spanish_concept": "sí",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U01-V10",
+          "spanish_concept": "no",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U01-E01",
+          "target_spanish": "saludo de la mañana",
+          "awajun_candidate": "Tsawajumek",
+          "source_url": "https://api-repositorio.unapiquitos.edu.pe/server/api/core/bitstreams/6c2fb4b9-2b57-4ae8-8d8d-d57e58992c0e/content",
+          "status": "documented_candidate_needs_community_validation",
+          "audio_asset": null,
+          "meaning_note": "Saludo de la mañana"
+        },
+        {
+          "id": "U01-E02",
+          "target_spanish": "¿cómo estás?",
+          "awajun_candidate": "Wajuk pujame?",
+          "source_url": "https://bvs.minsa.gob.pe/local/MINSA/5206.pdf",
+          "status": "documented_candidate_needs_community_validation",
+          "audio_asset": null,
+          "meaning_note": "¿Cómo estás?"
+        },
+        {
+          "id": "U01-E03",
+          "target_spanish": "estoy bien",
+          "awajun_candidate": "Maak pujajai",
+          "source_url": "https://api-repositorio.unapiquitos.edu.pe/server/api/core/bitstreams/6c2fb4b9-2b57-4ae8-8d8d-d57e58992c0e/content",
+          "status": "documented_candidate_needs_community_validation",
+          "audio_asset": null,
+          "meaning_note": "Estoy bien"
+        },
+        {
+          "id": "U01-E04",
+          "target_spanish": "¿cómo te llamas?",
+          "awajun_candidate": "¿Daagmish yaita?",
+          "source_url": "https://repositorio.unc.edu.pe/bitstream/handle/20.500.14074/8752/Tesis%20Eucebio%20Antuash%20Jempets..pdf?isAllowed=y&sequence=1",
+          "status": "documented_candidate_needs_community_validation",
+          "audio_asset": null,
+          "meaning_note": "¿Cómo te llamas?"
+        },
+        {
+          "id": "U01-E05",
+          "target_spanish": "mi nombre es…",
+          "awajun_candidate": "Mina daajuk …",
+          "source_url": "https://repositorio.unc.edu.pe/bitstream/handle/20.500.14074/8752/Tesis%20Eucebio%20Antuash%20Jempets..pdf?isAllowed=y&sequence=1",
+          "status": "documented_candidate_needs_community_validation",
+          "audio_asset": null,
+          "meaning_note": "Mi nombre es… (estructura por completar)"
+        },
+        {
+          "id": "U01-E06",
+          "target_spanish": "despedida (pendiente de registro)",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U02",
+      "title": "Mi familia y comunidad",
+      "learning_goal": "Reconocer personas y lugares cercanos",
+      "lessons": [
+        {
+          "id": "U02-L01",
+          "title": "Mi familia",
+          "goal": "Identificar integrantes familiares",
+          "status": "planned"
+        },
+        {
+          "id": "U02-L02",
+          "title": "Personas de mi comunidad",
+          "goal": "Identificar roles de la comunidad",
+          "status": "planned"
+        },
+        {
+          "id": "U02-L03",
+          "title": "¿Quién está aquí?",
+          "goal": "Relacionar nombres y personajes",
+          "status": "planned"
+        },
+        {
+          "id": "U02-L04",
+          "title": "Visitamos la comunidad",
+          "goal": "Aplicar el vocabulario en escenas",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U02-V01",
+          "spanish_concept": "madre",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V02",
+          "spanish_concept": "padre",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V03",
+          "spanish_concept": "abuela",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V04",
+          "spanish_concept": "abuelo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V05",
+          "spanish_concept": "hermano",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V06",
+          "spanish_concept": "hermana",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V07",
+          "spanish_concept": "familia",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V08",
+          "spanish_concept": "docente",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V09",
+          "spanish_concept": "estudiante",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V10",
+          "spanish_concept": "comunidad",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V11",
+          "spanish_concept": "vecino/vecina",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U02-V12",
+          "spanish_concept": "escuela",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U02-E01",
+          "target_spanish": "esta es mi familia",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U02-E02",
+          "target_spanish": "¿quién es?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U02-E03",
+          "target_spanish": "vamos a la escuela",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U03",
+      "title": "Nuestro entorno",
+      "learning_goal": "Reconocer elementos de la Amazonía y su entorno inmediato",
+      "lessons": [
+        {
+          "id": "U03-L01",
+          "title": "Los árboles y las plantas",
+          "goal": "Identificar vegetación",
+          "status": "planned"
+        },
+        {
+          "id": "U03-L02",
+          "title": "El río y la canoa",
+          "goal": "Identificar el entorno ribereño",
+          "status": "planned"
+        },
+        {
+          "id": "U03-L03",
+          "title": "Animales del bosque",
+          "goal": "Relacionar nombres y representaciones",
+          "status": "planned"
+        },
+        {
+          "id": "U03-L04",
+          "title": "Los colores de mi entorno",
+          "goal": "Identificar colores en contexto",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U03-V01",
+          "spanish_concept": "árbol",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V02",
+          "spanish_concept": "agua",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V03",
+          "spanish_concept": "río",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V04",
+          "spanish_concept": "canoa",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V05",
+          "spanish_concept": "flor",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V06",
+          "spanish_concept": "hoja",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V07",
+          "spanish_concept": "ave",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V08",
+          "spanish_concept": "pez",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V09",
+          "spanish_concept": "mariposa",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V10",
+          "spanish_concept": "sol",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V11",
+          "spanish_concept": "luna",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U03-V12",
+          "spanish_concept": "rojo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U03-E01",
+          "target_spanish": "encuentra el árbol",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U03-E02",
+          "target_spanish": "¿dónde está el río?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U03-E03",
+          "target_spanish": "señala la flor",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U04",
+      "title": "Mi hogar",
+      "learning_goal": "Reconocer objetos, espacios y rutinas del hogar",
+      "lessons": [
+        {
+          "id": "U04-L01",
+          "title": "Mi casa",
+          "goal": "Identificar espacios",
+          "status": "planned"
+        },
+        {
+          "id": "U04-L02",
+          "title": "Objetos de uso diario",
+          "goal": "Relacionar objetos y uso",
+          "status": "planned"
+        },
+        {
+          "id": "U04-L03",
+          "title": "En casa",
+          "goal": "Comprender acciones cotidianas",
+          "status": "planned"
+        },
+        {
+          "id": "U04-L04",
+          "title": "Busquemos en casa",
+          "goal": "Resolver actividades situadas",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U04-V01",
+          "spanish_concept": "casa",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V02",
+          "spanish_concept": "puerta",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V03",
+          "spanish_concept": "techo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V04",
+          "spanish_concept": "canasta",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V05",
+          "spanish_concept": "hamaca",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V06",
+          "spanish_concept": "olla",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V07",
+          "spanish_concept": "plato",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V08",
+          "spanish_concept": "taza",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V09",
+          "spanish_concept": "asiento",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V10",
+          "spanish_concept": "fuego",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V11",
+          "spanish_concept": "dormir",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U04-V12",
+          "spanish_concept": "comer",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U04-E01",
+          "target_spanish": "¿dónde está?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U04-E02",
+          "target_spanish": "entra a la casa",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U04-E03",
+          "target_spanish": "vamos a comer",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U05",
+      "title": "Números y cantidades",
+      "learning_goal": "Contar, ordenar y comparar cantidades en contexto",
+      "lessons": [
+        {
+          "id": "U05-L01",
+          "title": "Contamos del uno al tres",
+          "goal": "Relacionar cantidades pequeñas",
+          "status": "planned"
+        },
+        {
+          "id": "U05-L02",
+          "title": "Seguimos contando",
+          "goal": "Contar hasta seis",
+          "status": "planned"
+        },
+        {
+          "id": "U05-L03",
+          "title": "Contamos hasta diez",
+          "goal": "Asociar símbolos y objetos",
+          "status": "planned"
+        },
+        {
+          "id": "U05-L04",
+          "title": "Más o menos",
+          "goal": "Comparar conjuntos",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U05-V01",
+          "spanish_concept": "uno",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V02",
+          "spanish_concept": "dos",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V03",
+          "spanish_concept": "tres",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V04",
+          "spanish_concept": "cuatro",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V05",
+          "spanish_concept": "cinco",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V06",
+          "spanish_concept": "seis",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V07",
+          "spanish_concept": "siete",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V08",
+          "spanish_concept": "ocho",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V09",
+          "spanish_concept": "nueve",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V10",
+          "spanish_concept": "diez",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V11",
+          "spanish_concept": "más",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U05-V12",
+          "spanish_concept": "menos",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U05-E01",
+          "target_spanish": "¿cuántos hay?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U05-E02",
+          "target_spanish": "cuenta los objetos",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U05-E03",
+          "target_spanish": "hay más / hay menos",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U06",
+      "title": "Nuestra vida diaria",
+      "learning_goal": "Comprender verbos y secuencias de la vida cotidiana",
+      "lessons": [
+        {
+          "id": "U06-L01",
+          "title": "Al comenzar el día",
+          "goal": "Identificar rutinas",
+          "status": "planned"
+        },
+        {
+          "id": "U06-L02",
+          "title": "En movimiento",
+          "goal": "Reconocer acciones",
+          "status": "planned"
+        },
+        {
+          "id": "U06-L03",
+          "title": "Actividades de mi comunidad",
+          "goal": "Relacionar acciones con el contexto",
+          "status": "planned"
+        },
+        {
+          "id": "U06-L04",
+          "title": "Así es mi día",
+          "goal": "Ordenar acciones en secuencia",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U06-V01",
+          "spanish_concept": "despertar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V02",
+          "spanish_concept": "caminar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V03",
+          "spanish_concept": "correr",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V04",
+          "spanish_concept": "comer",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V05",
+          "spanish_concept": "beber",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V06",
+          "spanish_concept": "dormir",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V07",
+          "spanish_concept": "jugar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V08",
+          "spanish_concept": "sembrar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V09",
+          "spanish_concept": "recolectar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V10",
+          "spanish_concept": "pescar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V11",
+          "spanish_concept": "ayudar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U06-V12",
+          "spanish_concept": "lavar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U06-E01",
+          "target_spanish": "¿qué estás haciendo?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U06-E02",
+          "target_spanish": "vamos a jugar",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U06-E03",
+          "target_spanish": "ayudo en casa",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U07",
+      "title": "Nuestros relatos",
+      "learning_goal": "Escuchar y comprender narrativas breves culturalmente autorizadas",
+      "lessons": [
+        {
+          "id": "U07-L01",
+          "title": "Mila cuenta una historia",
+          "goal": "Escuchar y observar",
+          "status": "planned"
+        },
+        {
+          "id": "U07-L02",
+          "title": "Personajes y lugares",
+          "goal": "Identificar participantes",
+          "status": "planned"
+        },
+        {
+          "id": "U07-L03",
+          "title": "¿Qué sucedió?",
+          "goal": "Ordenar escenas",
+          "status": "planned"
+        },
+        {
+          "id": "U07-L04",
+          "title": "Volvemos a contar",
+          "goal": "Comprender y reconstruir secuencias",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U07-V01",
+          "spanish_concept": "relato",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V02",
+          "spanish_concept": "personaje",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V03",
+          "spanish_concept": "escuchar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V04",
+          "spanish_concept": "contar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V05",
+          "spanish_concept": "preguntar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V06",
+          "spanish_concept": "responder",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V07",
+          "spanish_concept": "bosque",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V08",
+          "spanish_concept": "animal",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V09",
+          "spanish_concept": "luna",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V10",
+          "spanish_concept": "sueño",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V11",
+          "spanish_concept": "inicio",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U07-V12",
+          "spanish_concept": "final",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U07-E01",
+          "target_spanish": "escucha el relato",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U07-E02",
+          "target_spanish": "¿quién aparece?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U07-E03",
+          "target_spanish": "¿qué ocurrió primero?",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "new_and_reinforcement",
+      "status": "curricular_proposal_not_yet_implemented"
+    },
+    {
+      "id": "U08",
+      "title": "La gran aventura",
+      "learning_goal": "Integrar y transferir lo aprendido en distintas situaciones",
+      "lessons": [
+        {
+          "id": "U08-L01",
+          "title": "Visitamos a nuestros amigos",
+          "goal": "Repaso de presentaciones y familia",
+          "status": "planned"
+        },
+        {
+          "id": "U08-L02",
+          "title": "Exploramos la ribera",
+          "goal": "Repaso del entorno y hogar",
+          "status": "planned"
+        },
+        {
+          "id": "U08-L03",
+          "title": "Preparamos nuestra aventura",
+          "goal": "Repaso de números y rutinas",
+          "status": "planned"
+        },
+        {
+          "id": "U08-L04",
+          "title": "La misión de Mila",
+          "goal": "Evaluación integradora con retos variados",
+          "status": "planned"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "U08-V01",
+          "spanish_concept": "saludo",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V02",
+          "spanish_concept": "nombre",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V03",
+          "spanish_concept": "familia",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V04",
+          "spanish_concept": "comunidad",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V05",
+          "spanish_concept": "árbol",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V06",
+          "spanish_concept": "río",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V07",
+          "spanish_concept": "canoa",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V08",
+          "spanish_concept": "casa",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V09",
+          "spanish_concept": "uno",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V10",
+          "spanish_concept": "cinco",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V11",
+          "spanish_concept": "ayudar",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        },
+        {
+          "id": "U08-V12",
+          "spanish_concept": "relato",
+          "awajun": null,
+          "audio_asset": null,
+          "image_asset": null,
+          "status": "needs_community_validation",
+          "notes": "No inventar traducción; usar forma correcta aprobada por hablante local"
+        }
+      ],
+      "expressions": [
+        {
+          "id": "U08-E01",
+          "target_spanish": "saluda a un personaje",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U08-E02",
+          "target_spanish": "encuentra un objeto",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        },
+        {
+          "id": "U08-E03",
+          "target_spanish": "responde a Mila",
+          "awajun_candidate": null,
+          "source_url": null,
+          "status": "needs_research_and_community_validation",
+          "audio_asset": null,
+          "meaning_note": null
+        }
+      ],
+      "content_type": "integrative_review",
+      "status": "curricular_proposal_not_yet_implemented"
+    }
+  ],
+  "validations": {
+    "community": "Nazareth, Chiriaco, Imaza (revisar variedad local)",
+    "rules": [
+      "Las equivalencias español–awajún no se infieren automáticamente",
+      "Una coincidencia bibliográfica no equivale a validación local",
+      "No generar audio ficticio ni TTS español simulando awajún",
+      "No considerar expresiones incompletas como oraciones listas para publicación",
+      "No eliminar datos del sistema Flutter existente"
+    ]
+  }
+}

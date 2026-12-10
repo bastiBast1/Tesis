@@ -1,0 +1,87 @@
+﻿unidad,tema,español,awajun_borrador,tipo,zona_en_escena,estado,fuente,aprobado_por,fecha_aprobacion,observaciones
+U01,Nos conocemos,saludo,kumpamát,dialogo_escena,Niño y niña levantan una mano,documentado_por_validar,diccionario,,,
+U01,Nos conocemos,amigo/a,ámik,dialogo_escena,Dos niños interactúan y se saludan,documentado_por_validar,diccionario,,,La amistad debe establecerse en la narración; no se infiere por apariencia.
+U01,Nos conocemos,casa,jéga,tocar,Vivienda de la derecha,documentado_por_validar,diccionario,,,
+U01,Nos conocemos,nombre,dáa,dialogo_escena,Bocadillo de presentación al tocar un personaje,documentado_por_validar,diccionario,,,
+U01,Nos conocemos,gracias,sé,dialogo_escena,Niño con canasta como contexto de intercambio,documentado_por_validar,diccionario,,,El niño no dice gracias en la imagen; añadir diálogo interactivo.
+U01,Nos conocemos,niño/a,úchi,tocar,Niños que están en el camino,documentado_por_validar,diccionario,,,Uchi es término genérico; las distinciones por género deben validarse.
+U01,Nos conocemos,saludar,kumpamát,dialogo_escena,Dos niños saludándose,documentado_por_validar,diccionario,,,
+U01,Nos conocemos,¿Cómo estás?,Wajuk pujame?,opcion_dialogo,Bocadillo al seleccionar al niño,frase_previa_por_validar,proyecto_previo,,,
+U01,Nos conocemos,Estoy bien,Maak pujajai,opcion_dialogo,Respuesta del segundo niño,frase_previa_por_validar,proyecto_previo,,,
+U01,Nos conocemos,¿Cómo te llamas?,Yaita dagmesh?,opcion_dialogo,Intercambio de nombres,frase_previa_por_validar,proyecto_previo,,,
+U01,Nos conocemos,Hasta luego,Ajum wainiami,opcion_dialogo,Despedida en camino,frase_previa_por_validar,proyecto_previo,,,
+U02,Mi familia y comunidad,familia,pataá,tocar_grupo,Grupo reunido sobre la estera,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,mamá,dukúj,personaje_con_identidad,Persona adulta de la familia que será señalada por el guion,documentado_por_validar,diccionario,,,No determinar parentesco por apariencia; asignar explícitamente roles mediante narrativa.
+U02,Mi familia y comunidad,papá,ápa,personaje_con_identidad,Adulto del grupo identificado en el guion,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,abuela,dukuch,personaje_con_identidad,Mujer mayor sentada a la derecha del grupo,documentado_por_validar,manual_cultura,,,Forma de parentesco por validar en Nazareth.
+U02,Mi familia y comunidad,abuelo,apach,personaje_con_identidad,Hombre mayor sentado a la izquierda del grupo,documentado_por_validar,manual_cultura,,,Forma de parentesco por validar en Nazareth.
+U02,Mi familia y comunidad,escuela,unúimatai jéga,tocar,Edificio con pizarra y maestra al fondo,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,docente,jintínkagtin,personaje_con_identidad,Mujer con libro junto al aula,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,niño/a,úchi,tocar,Niño sentado escribiendo en un cuaderno,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,canasta,chagkín,tocar,Cesto con frutas delante de la familia,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,casa,jéga,tocar,Viviendas de la aldea,documentado_por_validar,diccionario,,,
+U02,Mi familia y comunidad,fruta,yujág,tocar,Frutas del cesto,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,árbol,númi,tocar,Árbol grande en el extremo izquierdo,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,río,namák,tocar_region,Corriente de agua central,documentado_por_validar,diccionario,,,En el diccionario namák aparece también para pez; necesita contexto.
+U03,Nuestro entorno,agua,yúmi,tocar_region,Superficie azul del río,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,canoa,kánu,tocar,Canoa marrón en el centro-derecha,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,pez,namák,tocar,Pez debajo de la canoa,documentado_por_validar,diccionario,,,Namák designa pez y río en el diccionario: diferenciar por ilustración y contexto.
+U03,Nuestro entorno,guacamayo,yúsa,tocar,Ave grande azul-amarilla arriba a la izquierda,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,mariposa,wámpishuk,tocar,Insecto naranja arriba a la derecha,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,sol,étsa,tocar,Sol en el cielo arriba a la derecha,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,piedra,káya,tocar,Piedras junto a la orilla,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,flor,yagkú,tocar,Flor roja en el primer plano inferior izquierdo,documentado_por_validar,diccionario,,,El trabajo anterior usaba «yágkuj»; contrastar ortografía con el diccionario y hablantes.
+U03,Nuestro entorno,rojo,kapántu,asociar_color,Color de la flor roja,documentado_por_validar,diccionario,,,
+U03,Nuestro entorno,hoja,dúka,tocar,Hojas grandes en primer plano,documentado_por_validar,diccionario,,,
+U04,Mi hogar,casa,jéga,tocar_region,Vivienda completa,documentado_por_validar,diccionario,,,
+U04,Mi hogar,puerta,wáiti,tocar,Puerta de madera abierta a la derecha,documentado_por_validar,diccionario,,,
+U04,Mi hogar,cama,pegák,tocar,Cama bajo el mosquitero a la izquierda,documentado_por_validar,diccionario,,,
+U04,Mi hogar,canasta,chagkín,tocar,Canasta grande al frente a la izquierda,documentado_por_validar,diccionario,,,
+U04,Mi hogar,mesa,patasá yútai,tocar,Mesa central,documentado_por_validar,diccionario,,,Forma descriptiva: confirmar naturalidad en Nazareth.
+U04,Mi hogar,taza,shikiká umutái,tocar,Taza sobre la mesa,documentado_por_validar,diccionario,,,Expresión descriptiva: confirmar equivalencia de taza.
+U04,Mi hogar,plato,pingí yújmak egkeg yutai,tocar,Plato sobre la mesa,documentado_por_validar,diccionario,,,"Descripción, no sustantivo corto; revisar con docente."
+U04,Mi hogar,fuego,jíi,tocar,Fuego encendido bajo la olla,documentado_por_validar,diccionario,,,
+U04,Mi hogar,olla,apách ichínak,tocar,Olla oscura metálica sobre el fogón,documentado_por_validar,diccionario,,,"Término descriptivo del diccionario para olla, confirmar uso local."
+U04,Mi hogar,hamaca,,tocar,Hamaca de colores colgada en la pared,traduccion_pendiente,,,,
+U04,Mi hogar,asiento,,tocar,Banco redondo a la derecha de la mesa,traduccion_pendiente,,,,
+U05,Números y cantidades,uno,makichik,contar,Una canasta central o un niño señalando un dedo,documentado_por_validar,numeracion_uniciencia,,,
+U05,Números y cantidades,dos,jimag,contar,Dos tazas en el centro de la mesa,documentado_por_validar,numeracion_uniciencia,,,
+U05,Números y cantidades,tres,kampatum,contar,Tres guacamayos sobre rama o tres peces sobre hoja,documentado_por_validar,numeracion_uniciencia,,,
+U05,Números y cantidades,cuatro,ipak usumat,contar,Cuatro flores rojas colocadas en la hoja de abajo a la izquierda,documentado_por_validar,numeracion_uniciencia,,,
+U05,Números y cantidades,cinco,makichik uwejan amua,contar,Cinco dedos extendidos de la mano de un personaje,documentado_por_validar,numeracion_uniciencia,,,
+U05,Números y cantidades,pez,namák,contar,Tres peces sobre hoja,documentado_por_validar,diccionario,,,
+U05,Números y cantidades,guacamayo,yúsa,contar,Tres aves sobre la rama inferior derecha,documentado_por_validar,diccionario,,,
+U05,Números y cantidades,flor,yagkú,contar,Cuatro flores sobre hoja,documentado_por_validar,diccionario,,,
+U05,Números y cantidades,taza,shikiká umutái,contar,Dos tazas en la mesa,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,caminar,wekaegát,identificar_accion,Niño y niña con mochilas que caminan por camino,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,correr,tupikáut,identificar_accion,Niños que corren tras pelota en centro-izquierda,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,jugar,wasúgkamat,identificar_accion,Juego de pelota en el patio,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,sembrar,ajákmat,identificar_accion,Persona mayor y niño trabajando en sembrío centro-derecha,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,pescar,namák máu,identificar_accion,Niño recogiendo peces en red en canoa abajo derecha,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,lavar,niját,identificar_accion,Niña que lava ropa en el río abajo centro,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,beber,úmut,identificar_accion,Adulto bebiendo de recipiente arriba derecha,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,ayudar,yáit,identificar_accion,Niño colabora cargando leña abajo izquierda,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,dormir,kánut,identificar_accion,Niño acostado en cama al extremo superior izquierdo,documentado_por_validar,diccionario,,,
+U06,Nuestra vida diaria,comer,,identificar_accion,Familia comiendo en mesa arriba derecha,traduccion_pendiente,,,,
+U06,Nuestra vida diaria,despertar,,identificar_accion,Niño incorporándose en cama al extremo superior izquierdo,traduccion_pendiente,,,,
+U07,Nuestros relatos,cuento,áujmatmau,escucha_dialogo,Anciano relatando a niños sentados,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,escuchar,ántut,identificar_accion,Niños sentados prestando atención,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,luna,nántu,tocar,Luna brillante arriba derecha,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,noche,káshi,tocar_region,Cielo oscuro nocturno,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,fuego,jíi,tocar,Fogata central,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,guacamayo,yúsa,tocar,Ave grande coloreada en cielo sobre narrador,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,serpiente,dápi,tocar,Serpiente ilustrada en cielo superior derecho,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,delfín,apúupu,tocar,Delfín rosado en cielo como imagen evocada,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,canasta,chagkín,tocar,Cesta delante del narrador,documentado_por_validar,diccionario,,,
+U07,Nuestros relatos,jaguar,,tocar,Felino grande dibujado en cielo superior centro,traduccion_pendiente,,,,No se debe llamar jaguar en awajún sin identificar palabra validada; imagen fantástica.
+U07,Nuestros relatos,relatar,,escucha_dialogo,Anciano contando con mano elevada,traduccion_pendiente,,,,
+U08,La gran aventura,amigo/a,ámik,repaso_dialogo,Dos niños saludándose en el centro,documentado_por_validar,diccionario,,,
+U08,La gran aventura,familia,pataá,repaso_grupo,Grupo familiar junto a la casa,documentado_por_validar,diccionario,,,
+U08,La gran aventura,casa,jéga,tocar,Vivienda junto al río,documentado_por_validar,diccionario,,,
+U08,La gran aventura,canoa,kánu,tocar,Canoa grande en el primer plano derecho,documentado_por_validar,diccionario,,,
+U08,La gran aventura,río,namák,tocar_region,Agua bajo la canoa,documentado_por_validar,diccionario,,,No usar junto con pez sin contexto.
+U08,La gran aventura,flor,yagkú,tocar,Flores rosadas y rojas del extremo izquierdo,documentado_por_validar,diccionario,,,
+U08,La gran aventura,mariposa,wámpishuk,tocar,Mariposa en parte inferior izquierda,documentado_por_validar,diccionario,,,
+U08,La gran aventura,fruta,yujág,tocar,Cesta y frutas cerca de la casa,documentado_por_validar,diccionario,,,
+U08,La gran aventura,caminar,wekaegát,identificar_accion,Personajes caminando por sendero,documentado_por_validar,diccionario,,,
+U08,La gran aventura,ayudar,yáit,repaso_dialogo,Escena de trabajo colaborativo con canoa,documentado_por_validar,diccionario,,,"El verbo ayudar necesita un relato específico, no se deduce solo de proximidad."

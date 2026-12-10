@@ -1,0 +1,275 @@
+{
+  "file_count": 54,
+  "files": [
+    {
+      "path": "PROMPT_PARA_CODEX.txt",
+      "bytes": 8266,
+      "sha256": "0b4a916c4ba7cd80142bb5f9a25b45d650aa9d7cc5a6715175de80ea091588be"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/00.png",
+      "bytes": 99916,
+      "sha256": "a713c084b797030e0efe88ed653cd027dc78a256c6662f41216e99cf86a66423"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/01.png",
+      "bytes": 106483,
+      "sha256": "ed8f24232d0663b4d9aa776c39977e1cf623cc4d5e35763575d22fd0c61ad107"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/02.png",
+      "bytes": 111051,
+      "sha256": "b0e820f352e28d39f521807361d952245ff27e50bab081b664a84a03fa55f079"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/03.png",
+      "bytes": 115527,
+      "sha256": "fbe4d6c82b1ea71a0269cfebbdeef7444e9757952c7548aeb3cbb0c8d21a4b54"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/04.png",
+      "bytes": 113534,
+      "sha256": "e8dfcdfe2240503b7473a0916bc7f90209b5f1adad6cfa3e104aa3b3d2e3aec9"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/05.png",
+      "bytes": 109312,
+      "sha256": "870f5cf2f9a82439bceac967acec5e69ab2153e42d4ef3962c657f1ff15ea152"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/06.png",
+      "bytes": 110070,
+      "sha256": "11f529dba79d5d9485357de36964355536f4e55cc21cbe9168d1c1e1bc90eb3e"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/07.png",
+      "bytes": 109755,
+      "sha256": "d02985e587a3ba6eab3212d0a540f458d4c4d408aab636ffd9ffe500f428976f"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/08.png",
+      "bytes": 103196,
+      "sha256": "5661512a4d734d5eb4a8a2accee67c62e1d22f8439aaaa98af9c7e84280c0896"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/celebrar/celebrar_vista_previa.gif",
+      "bytes": 299813,
+      "sha256": "a5863e0d4f5eee773d8a93d5cd45e97bddf7c71241d1f6b0111c9197a0ab612d"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/00.png",
+      "bytes": 101238,
+      "sha256": "c4266dc60ea412e8a38b133c7cd57ec1ca406ad03ab7a2719bd654229c7729a5"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/01.png",
+      "bytes": 103639,
+      "sha256": "200d36010d7c4e52346b2fbde4e183cec9f54c0b17010a92ecf6cf341bd59347"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/02.png",
+      "bytes": 106876,
+      "sha256": "3155c79b44f28b40a1750b4aee1972cc188523df6d8dbd74e69166dba2f5a249"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/03.png",
+      "bytes": 114594,
+      "sha256": "9130b7d5ccf76e0c2f576f0c45c6f615fc15111b615f5427a531ac3067eda571"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/04.png",
+      "bytes": 115166,
+      "sha256": "42315fe3baa1d76bf5324de5b883ec0e79a2bc3ba8b61f6d15ebf84483037def"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/05.png",
+      "bytes": 111188,
+      "sha256": "78d0733ea7ffd91a80f7ad85675a2b1a2aa2fca4643bfcb2dd561b96639b7e9a"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/06.png",
+      "bytes": 110448,
+      "sha256": "6a48da7480cb2da91d90a7fbbb91fd644d899eb927eb67bd6b9ef3a62b5d1df2"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/07.png",
+      "bytes": 108789,
+      "sha256": "e14aab4e43e918c5d76388d5082e092b8397776c37a54f302de46a5a47f9a0a2"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/08.png",
+      "bytes": 103114,
+      "sha256": "7e41a8899d8e4fd56e5cc4775bfb1c8adccffc082e496c628742c1c9100fbb40"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/hablar/hablar_vista_previa.gif",
+      "bytes": 291011,
+      "sha256": "de054abcb7774dea64f1cb37d4674877f1a6ef42e67cbc8bb53afce32831a4f1"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/00.png",
+      "bytes": 101291,
+      "sha256": "753aed1e26f186597d162108e64fc337c34761380bb796a843c47b67102522da"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/01.png",
+      "bytes": 108038,
+      "sha256": "2fbcdcb5730c3b005530bf4af4574d927a266c679d54d7fb27c1f96e92285dc6"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/02.png",
+      "bytes": 106638,
+      "sha256": "479b7455e401f193cce765d7d9c0437e465354eff7b99ac2573db863ab73f54c"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/03.png",
+      "bytes": 111081,
+      "sha256": "94d4c47ebb6c9af646ff5411920ab67927018bcd39d0af02ebcea46badc70b21"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/04.png",
+      "bytes": 108887,
+      "sha256": "e111d44a148682d48a04b7b62526a22adee5a75c3037c0a4e8ebf4c7251af01a"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/05.png",
+      "bytes": 112984,
+      "sha256": "529705b5dc507a8d2a3558e9a1598e443ab0645a866cc612c22422e51d112d41"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/06.png",
+      "bytes": 115565,
+      "sha256": "6d9b47cc045f1016e81b8c9ff0030647a831a5f5b3a57a73a78fcd4340a8de47"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/07.png",
+      "bytes": 112198,
+      "sha256": "99714635e7dbe2d3fb0eb12fdd74cc819959bfbc00de64212f839acc698c36ce"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/08.png",
+      "bytes": 108727,
+      "sha256": "93b109801c5c05a4f6f0810197425b04d8e93aa09c6119b6fc46235df724ee76"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/animaciones/saludar/saludar_vista_previa.gif",
+      "bytes": 285158,
+      "sha256": "907f04dcb92f306ce777f12c2d36e21905ae36c05b661086dfc8be7124849948"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/dialogos/mj02_m01.json",
+      "bytes": 4692,
+      "sha256": "30ffb935bd118052012f0414342a8a67266b7f08858f420d9cc0ee6942f0657c"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/dialogos/mj02_m02.json",
+      "bytes": 4718,
+      "sha256": "6d7a9882d4c732180c0ae7b63dfa8209c38292ac28ca49aa2b71b4cf4cc3af98"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/dialogos/mj02_m03.json",
+      "bytes": 4794,
+      "sha256": "107b0e9cb4f1a4bf1858caa1e4091dd49c55e67c2f6e321aa65591423c41561d"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/fondos/mj02_m01_camino.png",
+      "bytes": 2417033,
+      "sha256": "07d9d49bbad7ae3abecfbbd0dd4cab2d537f2267b929838433966115d025d987"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/fondos/mj02_m02_vivienda.png",
+      "bytes": 2144386,
+      "sha256": "3cf76aade3297ea941e3bb6364a4a8203a10d5b39ac8e304be4c3a997280016f"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/fondos/mj02_m03_ribera.png",
+      "bytes": 2216490,
+      "sha256": "1fc4bfdc95cc15639eeaabfcfa6401913adaf100481068ec139c3a276745ea6b"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/manifest_mj02.json",
+      "bytes": 1912,
+      "sha256": "ce9f78bd89c43480889eccb642eb344dc2ea586e8c0e9c828f1d44cd4963afe7"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/personajes/escucha.png",
+      "bytes": 1244050,
+      "sha256": "c1237836037354837e841628e537ea1820bb3768e7c0858574f7269c6ee20626"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/personajes/feliz.png",
+      "bytes": 99916,
+      "sha256": "a713c084b797030e0efe88ed653cd027dc78a256c6662f41216e99cf86a66423"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/personajes/habla.png",
+      "bytes": 101238,
+      "sha256": "c4266dc60ea412e8a38b133c7cd57ec1ca406ad03ab7a2719bd654229c7729a5"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/personajes/saluda.png",
+      "bytes": 101291,
+      "sha256": "753aed1e26f186597d162108e64fc337c34761380bb796a843c47b67102522da"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/banner_mision_sin_texto.png",
+      "bytes": 29987,
+      "sha256": "be9fad5b243f5e7ecaa2ec19115850fa2d59f76a10c91a14d441b086d4564666"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/boton_redondo_sin_icono.png",
+      "bytes": 11532,
+      "sha256": "a8e4a1c013acd308e4ac4dcc8a62785e5cd27c45b3abc59ec36cc5d82d0f6d91"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/boton_verde_sin_texto.png",
+      "bytes": 11641,
+      "sha256": "776c1cd7bab3e7750536fe12847960b22ed71dd5aee7355bc451558d49a91b2f"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/burbuja_dialogo_sin_texto.png",
+      "bytes": 3453,
+      "sha256": "c647db96dd11455c79c44ed6a1b3685caad7c415e83fa8fc5cbe109a3a63612c"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/contador_sin_texto.png",
+      "bytes": 5469,
+      "sha256": "a6bcae310d7a7869ab773d5156e40372ee7d1fa4a640155852b2df15b30f80ca"
+    },
+    {
+      "path": "assets/mila/minijuegos/mj02/ui/panel_dialogo_sin_texto.png",
+      "bytes": 83557,
+      "sha256": "5d8e98aaea3b9cd4ce9fe970f1c0d1f709eaab4e0c1364233e1e958d192112c8"
+    },
+    {
+      "path": "design/referencias/MJ02_preview_M01.png",
+      "bytes": 1556105,
+      "sha256": "fa8f3bffb16cce933760ffd1cd0bf71f9fce3a8106bca2222a2134e3bd248d03"
+    },
+    {
+      "path": "design/referencias/MJ02_tres_escenarios.jpg",
+      "bytes": 278161,
+      "sha256": "511d1b22526dfd10df513fb38794c0ef3f985db5fac9ff8aef4c3824ae99f72b"
+    },
+    {
+      "path": "docs/PROMPT_CODEX_MJ02.md",
+      "bytes": 8266,
+      "sha256": "0b4a916c4ba7cd80142bb5f9a25b45d650aa9d7cc5a6715175de80ea091588be"
+    },
+    {
+      "path": "docs/README_MJ02.md",
+      "bytes": 2537,
+      "sha256": "3384d6098cba3f6982e5ab5b88f1ed6d743f419bbd08ede2ce72c3bb5e9e36d8"
+    },
+    {
+      "path": "docs/VALIDACION_LINGUISTICA.md",
+      "bytes": 1259,
+      "sha256": "e057f8f5e79f01a24135c018f4646888d4429a7e11a5bd4768eb93b97594373f"
+    },
+    {
+      "path": "tools/validar_mj02.py",
+      "bytes": 1466,
+      "sha256": "ad4adb876d6e9644abb4e7483b1ee3244754c8ed7e0c2bab988ffa520adf0c8c"
+    }
+  ]
+}

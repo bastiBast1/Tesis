@@ -1,0 +1,608 @@
+{
+  "U01": {
+    "regiones": {
+      "casa": [0.7875, 0.07555555555555556, 0.2125, 0.5555555555555556],
+      "niño/a": [0.2725, 0.3511111111111111, 0.1275, 0.4],
+      "saludar": [0.2675, 0.3377777777777778, 0.2925, 0.4177777777777778],
+      "cargar la canasta": [0.5975, 0.35555555555555557, 0.115, 0.31555555555555553],
+      "estar sentada": [0.82, 0.38666666666666666, 0.14, 0.2577777777777778]
+    },
+    "identidades": {},
+    "lecciones": {
+      "1": {
+        "vocabulario": [
+          "saludo",
+          "saludar",
+          "niño/a",
+          "casa"
+        ],
+        "actividades": [
+          {
+            "tipo": "accion",
+            "pregunta": "¿En qué tarjeta se saludan los dos niños?",
+            "respuesta": "saludar",
+            "opciones": [
+              "saludar",
+              "cargar la canasta",
+              "estar sentada"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: casa?",
+            "respuesta": "casa",
+            "opciones": [
+              "casa",
+              "niño/a",
+              "saludar"
+            ]
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "Los dos niños se saludan en el camino. ¿Cómo puedes iniciar el diálogo?",
+            "respuesta": "¡Hola!",
+            "opciones": [
+              "¡Hola!",
+              "Estoy bien",
+              "Hasta luego"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "2": {
+        "vocabulario": [
+          "saludo",
+          "¿Cómo estás?",
+          "Estoy bien"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "Mila quiere saber cómo se siente el niño del centro. ¿Qué le pregunta?",
+            "respuesta": "¿Cómo estás?",
+            "opciones": [
+              "¿Cómo estás?",
+              "¿Cómo te llamas?",
+              "Hasta luego"
+            ],
+            "expresion": "¿Cómo estás?"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "Mila: ¿Cómo estás? El niño del centro quiere decir que se siente bien. Elige su respuesta.",
+            "respuesta": "Estoy bien",
+            "opciones": [
+              "Estoy bien",
+              "Hasta luego",
+              "¿Cómo te llamas?"
+            ],
+            "expresion": "Estoy bien"
+          }
+        ],
+        "escena": "como_estas",
+        "demostracion": false
+      },
+      "3": {
+        "vocabulario": [
+          "nombre",
+          "amigo/a",
+          "¿Cómo te llamas?"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "Mila presenta al niño del centro como su amigo. ¿Qué puede preguntarle para conocer su nombre?",
+            "respuesta": "¿Cómo te llamas?",
+            "opciones": [
+              "¿Cómo te llamas?",
+              "¿Cómo estás?",
+              "Hasta luego"
+            ],
+            "expresion": "¿Cómo te llamas?"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "El niño del centro se presenta. ¿Cómo podría empezar?",
+            "respuesta": "Me llamo…",
+            "opciones": [
+              "Me llamo…",
+              "Estoy bien",
+              "Hasta luego"
+            ]
+          }
+        ],
+        "escena": "presentacion",
+        "demostracion": false
+      },
+      "4": {
+        "vocabulario": [
+          "gracias",
+          "Hasta luego",
+          "saludo",
+          "Estoy bien"
+        ],
+        "actividades": [
+          {
+            "tipo": "dialogo",
+            "pregunta": "En el diálogo, el niño le ofrece su canasta a la niña. ¿Qué puede decir ella para agradecerle?",
+            "respuesta": "Gracias",
+            "opciones": [
+              "Gracias",
+              "Hasta luego",
+              "¿Cómo te llamas?"
+            ]
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "Antes de irse, el niño junto a la casa quiere despedirse. ¿Qué podría decir?",
+            "respuesta": "Hasta luego",
+            "opciones": [
+              "Hasta luego",
+              "Estoy bien",
+              "Gracias"
+            ],
+            "expresion": "Hasta luego"
+          },
+          {
+            "tipo": "dialogo",
+            "pregunta": "Recuerda el encuentro anterior. Mila pregunta: ¿Cómo estás? ¿Qué dices si te sientes bien?",
+            "respuesta": "Estoy bien",
+            "opciones": [
+              "Estoy bien",
+              "Hasta luego",
+              "¿Cómo te llamas?"
+            ],
+            "expresion": "Estoy bien",
+            "escena": "como_estas"
+          }
+        ],
+        "escena": "despedida",
+        "demostracion": false
+      }
+    }
+  },
+  "U02": {
+    "regiones": {
+      "familia": [0.215, 0.3333333333333333, 0.46, 0.52],
+      "mamá": [0.4425, 0.3688888888888889, 0.13, 0.2],
+      "papá": [0.355, 0.32, 0.1175, 0.24444444444444444],
+      "abuela": [0.5475, 0.4711111111111111, 0.1275, 0.3466666666666667],
+      "abuelo": [0.2175, 0.4088888888888889, 0.155, 0.39555555555555555],
+      "escuela": [0.6575, 0.057777777777777775, 0.3425, 0.4311111111111111],
+      "docente": [0.7175, 0.28888888888888886, 0.1, 0.39555555555555555],
+      "niño/a": [0.8475, 0.4177777777777778, 0.135, 0.3022222222222222],
+      "canasta": [0.435, 0.7822222222222223, 0.105, 0.13333333333333333],
+      "casa": [0.1925, 0.28444444444444444, 0.1125, 0.14666666666666667],
+      "fruta": [0.435, 0.7644444444444445, 0.085, 0.08888888888888889]
+    },
+    "identidades": {
+      "familia": "En esta historia, esta es la familia reunida junto a la escuela.",
+      "mamá": "Mila presenta a la mamá: está detrás de la niña.",
+      "papá": "Mila presenta al papá: está detrás del niño de la estera.",
+      "abuela": "Mila presenta a la abuela: está sentada a la derecha de la estera.",
+      "abuelo": "Mila presenta al abuelo: está sentado a la izquierda, con un bastón.",
+      "docente": "Mila presenta a la docente frente al aula, con un libro."
+    },
+    "lecciones": {
+      "1": {
+        "vocabulario": [
+          "familia",
+          "mamá",
+          "papá"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: familia?",
+            "respuesta": "familia",
+            "opciones": [
+              "familia",
+              "escuela",
+              "canasta"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿A quién presentó Mila como mamá?",
+            "respuesta": "mamá",
+            "opciones": [
+              "mamá",
+              "papá",
+              "docente"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿A quién presentó Mila como papá?",
+            "respuesta": "papá",
+            "opciones": [
+              "papá",
+              "mamá",
+              "abuelo"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "2": {
+        "vocabulario": [
+          "abuela",
+          "abuelo",
+          "familia"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿A quién presentó Mila como abuela?",
+            "respuesta": "abuela",
+            "opciones": [
+              "abuela",
+              "abuelo",
+              "docente"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿A quién presentó Mila como abuelo?",
+            "respuesta": "abuelo",
+            "opciones": [
+              "abuelo",
+              "abuela",
+              "papá"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: familia?",
+            "respuesta": "familia",
+            "opciones": [
+              "familia",
+              "casa",
+              "canasta"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "3": {
+        "vocabulario": [
+          "escuela",
+          "docente",
+          "niño/a"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: escuela?",
+            "respuesta": "escuela",
+            "opciones": [
+              "escuela",
+              "casa",
+              "familia"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿A quién presentó Mila como docente?",
+            "respuesta": "docente",
+            "opciones": [
+              "docente",
+              "abuela",
+              "mamá"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra al niño que escribe?",
+            "respuesta": "niño/a",
+            "opciones": [
+              "niño/a",
+              "docente",
+              "abuelo"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "4": {
+        "vocabulario": [
+          "canasta",
+          "fruta",
+          "casa",
+          "escuela"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: canasta?",
+            "respuesta": "canasta",
+            "opciones": [
+              "canasta",
+              "casa",
+              "niño/a"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: fruta?",
+            "respuesta": "fruta",
+            "opciones": [
+              "fruta",
+              "casa",
+              "escuela"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: casa?",
+            "respuesta": "casa",
+            "opciones": [
+              "casa",
+              "escuela",
+              "familia"
+            ]
+          }
+        ],
+        "demostracion": false
+      }
+    }
+  },
+  "U03": {
+    "regiones": {
+      "árbol": [0, 0, 0.275, 0.4],
+      "río": [0.7525, 0.38222222222222224, 0.2475, 0.3111111111111111],
+      "agua": [0.885, 0.48444444444444446, 0.115, 0.27555555555555555],
+      "canoa": [0.5825, 0.47555555555555556, 0.235, 0.1511111111111111],
+      "pez": [0.7125, 0.68, 0.1575, 0.14666666666666667],
+      "guacamayo": [0.295, 0, 0.14, 0.2577777777777778],
+      "mariposa": [0.65, 0.12, 0.095, 0.16444444444444445],
+      "sol": [0.7775, 0, 0.135, 0.21333333333333335],
+      "piedra": [0.5925, 0.84, 0.1725, 0.16],
+      "flor": [0.01, 0.7155555555555555, 0.1375, 0.24888888888888888],
+      "hoja": [0.405, 0.6977777777777778, 0.1475, 0.3022222222222222]
+    },
+    "identidades": {},
+    "lecciones": {
+      "1": {
+        "vocabulario": [
+          "árbol",
+          "sol",
+          "piedra"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: árbol?",
+            "respuesta": "árbol",
+            "opciones": [
+              "árbol",
+              "sol",
+              "piedra"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: sol?",
+            "respuesta": "sol",
+            "opciones": [
+              "sol",
+              "árbol",
+              "canoa"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: piedra?",
+            "respuesta": "piedra",
+            "opciones": [
+              "piedra",
+              "flor",
+              "árbol"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "2": {
+        "vocabulario": [
+          "río",
+          "agua",
+          "canoa"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra el río junto a la canoa?",
+            "respuesta": "río",
+            "opciones": [
+              "río",
+              "árbol",
+              "sol"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿En qué tarjeta se ve la superficie del agua?",
+            "respuesta": "agua",
+            "opciones": [
+              "agua",
+              "piedra",
+              "hoja"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: canoa?",
+            "respuesta": "canoa",
+            "opciones": [
+              "canoa",
+              "piedra",
+              "árbol"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "3": {
+        "vocabulario": [
+          "pez",
+          "guacamayo",
+          "mariposa"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra el pez que nada debajo de la canoa?",
+            "respuesta": "pez",
+            "opciones": [
+              "pez",
+              "guacamayo",
+              "mariposa"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: guacamayo?",
+            "respuesta": "guacamayo",
+            "opciones": [
+              "guacamayo",
+              "mariposa",
+              "sol"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: mariposa?",
+            "respuesta": "mariposa",
+            "opciones": [
+              "mariposa",
+              "pez",
+              "guacamayo"
+            ]
+          }
+        ],
+        "demostracion": false
+      },
+      "4": {
+        "vocabulario": [
+          "flor",
+          "rojo",
+          "hoja",
+          "piedra"
+        ],
+        "actividades": [
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: flor?",
+            "respuesta": "flor",
+            "opciones": [
+              "flor",
+              "hoja",
+              "piedra"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿Qué tarjeta muestra: hoja?",
+            "respuesta": "hoja",
+            "opciones": [
+              "hoja",
+              "piedra",
+              "sol"
+            ]
+          },
+          {
+            "tipo": "objeto",
+            "pregunta": "¿En qué tarjeta se ve una flor roja?",
+            "respuesta": "flor",
+            "opciones": [
+              "flor",
+              "hoja",
+              "piedra"
+            ]
+          }
+        ],
+        "demostracion": false
+      }
+    }
+  },
+  "U05": {
+    "regiones": {
+      "las tazas": [0.33, 0.4088888888888889, 0.125, 0.15555555555555556],
+      "los peces": [0.4775, 0.4177777777777778, 0.185, 0.15555555555555556],
+      "los guacamayos": [0.78, 0.7111111111111111, 0.17, 0.2],
+      "la canasta": [0.1975, 0.35555555555555557, 0.1175, 0.21333333333333335],
+      "las flores": [0.23, 0.7644444444444445, 0.1375, 0.19111111111111112]
+    },
+    "identidades": {},
+    "lecciones": {
+      "3": {
+        "vocabulario": [
+          "uno",
+          "dos",
+          "tres",
+          "cuatro"
+        ],
+        "actividades": [
+          {
+            "tipo": "conteo",
+            "pregunta": "¿Cuántas canastas ves en el recorte?",
+            "respuesta": "1",
+            "opciones": [
+              "1",
+              "2",
+              "3"
+            ],
+            "region": "la canasta"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "¿Cuántas tazas ves en el recorte?",
+            "respuesta": "2",
+            "opciones": [
+              "2",
+              "1",
+              "3"
+            ],
+            "region": "las tazas"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "¿Cuántos peces ves sobre la hoja?",
+            "respuesta": "3",
+            "opciones": [
+              "3",
+              "2",
+              "4"
+            ],
+            "region": "los peces"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "¿Cuántos guacamayos ves en la rama?",
+            "respuesta": "3",
+            "opciones": [
+              "3",
+              "2",
+              "4"
+            ],
+            "region": "los guacamayos"
+          },
+          {
+            "tipo": "conteo",
+            "pregunta": "¿Cuántas flores rojas hay sobre la hoja?",
+            "respuesta": "4",
+            "opciones": [
+              "4",
+              "3",
+              "5"
+            ],
+            "region": "las flores"
+          }
+        ],
+        "demostracion": true
+      }
+    }
+  }
+}

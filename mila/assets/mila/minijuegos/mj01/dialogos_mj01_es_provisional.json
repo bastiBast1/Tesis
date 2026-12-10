@@ -1,0 +1,119 @@
+{
+  "mission_id": "MJ01-M01",
+  "content_version": 1,
+  "status": "prototipo_es",
+  "description": "Consignas del prototipo con nombres de objetos en awajún. Audio pendiente.",
+  "dialogues": [
+    {
+      "id": "MJ01-M01-BIENVENIDA",
+      "role": "bienvenida",
+      "text_es": "¡Hola, aventurero! Hoy vamos a explorar el bosque. ¿Me acompañas?",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-D01",
+      "role": "instruccion",
+      "target": "arbol_grande",
+      "text_es": "Selecciona numi",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-OK01",
+      "role": "acierto",
+      "text_es": "¡Muy bien! ¡Encontraste el árbol!",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-ERROR01",
+      "role": "error",
+      "text_es": "¡Casi! Observa con atención e inténtalo otra vez.",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-PISTA01",
+      "role": "pista",
+      "text_es": "Busca cerca del sendero. Tiene un tronco grande y muchas hojas.",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-D02",
+      "role": "instruccion",
+      "target": "canoa",
+      "text_es": "Selecciona kanu",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-OK02",
+      "role": "acierto",
+      "text_es": "¡Excelente! ¡La encontraste!",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-ERROR02",
+      "role": "error",
+      "text_es": "Mira cerca del agua. ¡Puedes intentarlo otra vez!",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-D03",
+      "role": "instruccion",
+      "target": "flor_roja",
+      "text_es": "Selecciona yagkúg",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-OK03",
+      "role": "acierto",
+      "text_es": "¡Lo conseguiste! Has completado los desafíos.",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-ERROR03",
+      "role": "error",
+      "text_es": "Observa las plantas del lado izquierdo. ¿Ves una flor de color rojo?",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M01-FINAL",
+      "role": "despedida",
+      "text_es": "¡Qué gran aventura! Seguiremos descubriendo nuestro entorno juntos.",
+      "text_awajun": null,
+      "audio_awajun_asset": null,
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "mission_id": "mj02_m01",
+  "minigame_id": "mj02",
+  "title_es": "Nos saludamos",
+  "subtitle_es": "Aprendemos a saludarnos",
+  "locale_source": "agr",
+  "locale_support": "es-PE",
+  "text_review_status": "PROVISIONAL_VALIDACION_NAZARETH_PENDIENTE",
+  "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m01_camino.png",
+  "intro_es": "Mila te encuentra en el camino de la comunidad. Practiquemos cómo saludarnos.",
+  "outro_es": "¡Excelente! Ya reconoces un saludo y una respuesta cotidiana en awajún.",
+  "progress_total": 3,
+  "initial_translation_visible": true,
+  "allow_hide_translation_on_replay": true,
+  "audio_enabled": false,
+  "speech_recognition_enabled": false,
+  "requires_internet": false,
+  "bonus_expression": [],
+  "steps": [
+    {
+      "step_id": "saludo",
+      "type": "teach_then_choice",
+      "mila_pose": "saluda",
+      "teach": {
+        "awajun_text": "Pujamek",
+        "spanish_text": "Saludo; uso contextual por validar",
+        "narration_es": "Mila te saluda al encontrarte.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Cuál de estas expresiones usarías como saludo?",
+        "choice_kind": "awajun",
+        "choices": [
+          {
+            "id": "pujamek",
+            "awajun_text": "Pujamek",
+            "spanish_text": "Saludo"
+          },
+          {
+            "id": "see",
+            "awajun_text": "See",
+            "spanish_text": "Gracias"
+          },
+          {
+            "id": "wainiami",
+            "awajun_text": "Ajum wainiami",
+            "spanish_text": "Hasta luego"
+          }
+        ],
+        "correct_choice_id": "pujamek",
+        "hint_es": "Busca la expresión que acabamos de aprender.",
+        "correct_feedback_es": "¡Muy bien! Reconociste el saludo.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "pregunta_estado",
+      "type": "teach_then_choice",
+      "mila_pose": "habla",
+      "teach": {
+        "awajun_text": "Wajuk pujame?",
+        "spanish_text": "¿Cómo estás?",
+        "narration_es": "Ahora Mila quiere saber cómo estás.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Qué significa «Wajuk pujame?»?",
+        "choice_kind": "spanish",
+        "choices": [
+          {
+            "id": "estado",
+            "awajun_text": null,
+            "spanish_text": "¿Cómo estás?"
+          },
+          {
+            "id": "gracias",
+            "awajun_text": null,
+            "spanish_text": "Gracias"
+          },
+          {
+            "id": "origen",
+            "awajun_text": null,
+            "spanish_text": "¿De dónde eres?"
+          }
+        ],
+        "correct_choice_id": "estado",
+        "hint_es": "Es una pregunta sobre cómo se siente una persona.",
+        "correct_feedback_es": "¡Correcto! Mila te preguntó cómo estás.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "respuesta_estado",
+      "type": "teach_then_choice",
+      "mila_pose": "escucha",
+      "teach": {
+        "awajun_text": "Maak pujajai",
+        "spanish_text": "Estoy bien",
+        "narration_es": "Podemos responder de esta manera cuando estamos bien.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "Mila dice «Wajuk pujame?». ¿Qué respuesta elegirías?",
+        "choice_kind": "awajun",
+        "choices": [
+          {
+            "id": "bien",
+            "awajun_text": "Maak pujajai",
+            "spanish_text": "Estoy bien"
+          },
+          {
+            "id": "despedida",
+            "awajun_text": "Ajum wainiami",
+            "spanish_text": "Hasta luego"
+          },
+          {
+            "id": "gracias",
+            "awajun_text": "See",
+            "spanish_text": "Gracias"
+          }
+        ],
+        "correct_choice_id": "bien",
+        "hint_es": "Elige la expresión que significa «Estoy bien».",
+        "correct_feedback_es": "¡Así se responde! Has completado el saludo.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    }
+  ]
+}

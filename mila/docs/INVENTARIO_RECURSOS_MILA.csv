@@ -1,0 +1,175 @@
+﻿Etiqueta;Pertenece a;Escena o uso;Tipo;Estado;Ruta desde mila;Detalle
+UNIDADES_ESCENARIOS_U01;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u01.png;
+UNIDADES_ESCENARIOS_U02;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u02.png;
+UNIDADES_ESCENARIOS_U03;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u03.png;
+UNIDADES_ESCENARIOS_U04;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u04.png;
+UNIDADES_ESCENARIOS_U05;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u05.png;
+UNIDADES_ESCENARIOS_U06;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u06.png;
+UNIDADES_ESCENARIOS_U07;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u07.png;
+UNIDADES_ESCENARIOS_U08;Catálogo U01–U08;escenarios;Imagen;Disponible;assets/mila/unidades/escenarios/u08.png;
+UNIDADES_ESCENARIOS_U01_COMPLEMENTOS_COMO_ESTAS;Catálogo U01–U08;escenarios/u01_complementos;Imagen;Disponible;assets/mila/unidades/escenarios/u01_complementos/como_estas.png;
+UNIDADES_ESCENARIOS_U01_COMPLEMENTOS_DESPEDIDA;Catálogo U01–U08;escenarios/u01_complementos;Imagen;Disponible;assets/mila/unidades/escenarios/u01_complementos/despedida.png;
+UNIDADES_ESCENARIOS_U01_COMPLEMENTOS_PRESENTACION;Catálogo U01–U08;escenarios/u01_complementos;Imagen;Disponible;assets/mila/unidades/escenarios/u01_complementos/presentacion.png;
+REFERENCIAS_01_REFERENCIA_ELEGIDA_POR_USUARIO;Diseño / Referencias;01_REFERENCIA_ELEGIDA_POR_USUARIO;Imagen;Referencia visual;design/referencias/01_REFERENCIA_ELEGIDA_POR_USUARIO.jpg;
+REFERENCIAS_02_VARIANTE_SIN_TITULO_GRANDE;Diseño / Referencias;02_VARIANTE_SIN_TITULO_GRANDE;Imagen;Referencia visual;design/referencias/02_VARIANTE_SIN_TITULO_GRANDE.png;
+REFERENCIAS_03_PERSONAJE_CONCEPTO;Diseño / Referencias;03_PERSONAJE_CONCEPTO;Imagen;Referencia visual;design/referencias/03_PERSONAJE_CONCEPTO.png;
+REFERENCIAS_04_CONCEPTO_4_PANTALLAS_ALTERNATIVO;Diseño / Referencias;04_CONCEPTO_4_PANTALLAS_ALTERNATIVO;Imagen;Referencia visual;design/referencias/04_CONCEPTO_4_PANTALLAS_ALTERNATIVO.png;
+REFERENCIAS_MJ01_HOJA_DE_DISENO;Diseño / Referencias;MJ01_hoja_de_diseno;Imagen;Referencia visual;design/referencias/MJ01_hoja_de_diseno.png;
+REFERENCIAS_MJ01_REFERENCIA_VISUAL_APROBADA;Diseño / Referencias;MJ01_referencia_visual_aprobada;Imagen;Referencia visual;design/referencias/MJ01_referencia_visual_aprobada.png;
+REFERENCIAS_MJ01_ZONAS_INTERACTIVAS_SOLO_DEBUG;Diseño / Referencias;MJ01_zonas_interactivas_SOLO_DEBUG;Imagen;Referencia visual;design/referencias/MJ01_zonas_interactivas_SOLO_DEBUG.png;
+REFERENCIAS_MJ02_PREVIEW_M01;Diseño / Referencias;MJ02_preview_M01;Imagen;Referencia visual;design/referencias/MJ02_preview_M01.png;
+REFERENCIAS_MJ02_TRES_ESCENARIOS;Diseño / Referencias;MJ02_tres_escenarios;Imagen;Referencia visual;design/referencias/MJ02_tres_escenarios.jpg;
+REFERENCIAS_BIENVENIDA_APROBADA_V2;Diseño / Referencias;bienvenida_aprobada_v2;Imagen;Referencia visual;design/referencias/bienvenida_aprobada_v2.png;
+REFERENCIAS_REFERENCIA_VISUAL_APROBADA;Diseño / Referencias;referencia_visual_aprobada;Imagen;Referencia visual;design/referencias/referencia_visual_aprobada.png;
+FONDOS_BAGUA_RIO_ESTILIZADO;Interfaz / Fondos;bagua_rio_estilizado;Imagen;Disponible;assets/mila/fondos/bagua_rio_estilizado.jpg;
+FONDOS_BIENVENIDA_RIO;Interfaz / Fondos;bienvenida_rio;Imagen;Disponible;assets/mila/fondos/bienvenida_rio.jpg;
+UI_BANNER_MADERA;Interfaz general;ui_banner_madera;Imagen;Disponible;assets/mila/ui_banner_madera.png;
+MINIJUEGOS_MJ01_MJ01_M01_BOSQUE;MJ01 / El bosque habla;mj01_m01_bosque;Fondo de escena;Disponible;assets/mila/minijuegos/mj01/mj01_m01_bosque.png;
+MINIJUEGOS_MJ01_MJ01_M02_ORILLA_DEL_RIO;MJ01 / El bosque habla;mj01_m02_orilla_del_rio;Fondo de escena;Disponible;assets/mila/minijuegos/mj01/mj01_m02_orilla_del_rio.png;
+MINIJUEGOS_MJ01_MJ01_M03_PATIO_DE_LA_CASA;MJ01 / El bosque habla;mj01_m03_patio_de_la_casa;Fondo de escena;Disponible;assets/mila/minijuegos/mj01/mj01_m03_patio_de_la_casa.png;
+MINIJUEGOS_MJ01_MJ01_M04_CHACRA;MJ01 / El bosque habla;mj01_m04_chacra;Fondo de escena;Disponible;assets/mila/minijuegos/mj01/mj01_m04_chacra.png;
+MINIJUEGOS_MJ01_UI_BANNER_MISION_SIN_TEXTO;MJ01 / El bosque habla;ui;Imagen;Disponible;assets/mila/minijuegos/mj01/ui/banner_mision_sin_texto.png;
+MINIJUEGOS_MJ01_UI_BOTON_REDONDO_SIN_ICONO;MJ01 / El bosque habla;ui;Imagen;Disponible;assets/mila/minijuegos/mj01/ui/boton_redondo_sin_icono.png;
+MINIJUEGOS_MJ01_UI_BOTON_VERDE_SIN_TEXTO;MJ01 / El bosque habla;ui;Imagen;Disponible;assets/mila/minijuegos/mj01/ui/boton_verde_sin_texto.png;
+MINIJUEGOS_MJ01_UI_CONTADOR_SIN_TEXTO;MJ01 / El bosque habla;ui;Imagen;Disponible;assets/mila/minijuegos/mj01/ui/contador_sin_texto.png;
+MINIJUEGOS_MJ01_UI_PANEL_DIALOGO_SIN_TEXTO;MJ01 / El bosque habla;ui;Imagen;Disponible;assets/mila/minijuegos/mj01/ui/panel_dialogo_sin_texto.png;
+MJ02_M02_ELIGE_NOMBRE_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos conocemos;Audio modelo;Pendiente;;Yaita dagmesh? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M02_ELIGE_NOMBRE_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos conocemos;Tomas de referencia;Pendiente;;Yaita dagmesh? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M02_NOMBRE_SIGNIFICADO_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos conocemos;Audio modelo;Pendiente;;Yaita dagmesh? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M02_NOMBRE_SIGNIFICADO_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos conocemos;Tomas de referencia;Pendiente;;Yaita dagmesh? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M02_ORIGEN_SIGNIFICADO_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos conocemos;Audio modelo;Pendiente;;Tuwiyampaitpa? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M02_ORIGEN_SIGNIFICADO_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos conocemos;Tomas de referencia;Pendiente;;Tuwiyampaitpa? | assets/mila/minijuegos/mj02/dialogos/mj02_m02.json
+MJ02_M03_AGRADECER_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos despedimos;Audio modelo;Pendiente;;See | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M03_AGRADECER_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos despedimos;Tomas de referencia;Pendiente;;See | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M03_DESPEDIDA_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos despedimos;Audio modelo;Pendiente;;Ajum wainiami | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M03_DESPEDIDA_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos despedimos;Tomas de referencia;Pendiente;;Ajum wainiami | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M03_RESPONDER_GRACIAS_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos despedimos;Audio modelo;Pendiente;;Atsa wajinmagki | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M03_RESPONDER_GRACIAS_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos despedimos;Tomas de referencia;Pendiente;;Atsa wajinmagki | assets/mila/minijuegos/mj02/dialogos/mj02_m03.json
+MJ02_M01_PREGUNTA_ESTADO_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos saludamos;Audio modelo;Pendiente;;Wajuk pujame? | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MJ02_M01_PREGUNTA_ESTADO_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos saludamos;Tomas de referencia;Pendiente;;Wajuk pujame? | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MJ02_M01_RESPUESTA_ESTADO_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos saludamos;Audio modelo;Pendiente;;Maak pujajai | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MJ02_M01_RESPUESTA_ESTADO_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos saludamos;Tomas de referencia;Pendiente;;Maak pujajai | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MJ02_M01_SALUDO_AUDIO_AWAJUN_ASSET;MJ02 / Conversaciones con Mila;Nos saludamos;Audio modelo;Pendiente;;Pujamek | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MJ02_M01_SALUDO_RESPONSE_REFERENCE_AUDIO_ASSETS;MJ02 / Conversaciones con Mila;Nos saludamos;Tomas de referencia;Pendiente;;Pujamek | assets/mila/minijuegos/mj02/dialogos/mj02_m01.json
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_00;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/00.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_01;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/01.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_02;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/02.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_03;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/03.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_04;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/04.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_05;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/05.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_06;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/06.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_07;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/07.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_08;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/08.png;
+MINIJUEGOS_MJ02_ANIMACIONES_CELEBRAR_CELEBRAR_VISTA_PREVIA;MJ02 / Conversaciones con Mila;animaciones/celebrar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/celebrar/celebrar_vista_previa.gif;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_00;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/00.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_01;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/01.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_02;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/02.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_03;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/03.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_04;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/04.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_05;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/05.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_06;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/06.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_07;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/07.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_08;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/08.png;
+MINIJUEGOS_MJ02_ANIMACIONES_HABLAR_HABLAR_VISTA_PREVIA;MJ02 / Conversaciones con Mila;animaciones/hablar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/hablar/hablar_vista_previa.gif;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_00;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/00.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_01;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/01.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_02;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/02.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_03;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/03.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_04;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/04.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_05;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/05.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_06;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/06.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_07;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/07.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_08;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/08.png;
+MINIJUEGOS_MJ02_ANIMACIONES_SALUDAR_SALUDAR_VISTA_PREVIA;MJ02 / Conversaciones con Mila;animaciones/saludar;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/animaciones/saludar/saludar_vista_previa.gif;
+MINIJUEGOS_MJ02_FONDOS_MJ02_M01_CAMINO;MJ02 / Conversaciones con Mila;fondos;Fondo de escena;Disponible;assets/mila/minijuegos/mj02/fondos/mj02_m01_camino.png;
+MINIJUEGOS_MJ02_FONDOS_MJ02_M02_VIVIENDA;MJ02 / Conversaciones con Mila;fondos;Fondo de escena;Disponible;assets/mila/minijuegos/mj02/fondos/mj02_m02_vivienda.png;
+MINIJUEGOS_MJ02_FONDOS_MJ02_M03_RIBERA;MJ02 / Conversaciones con Mila;fondos;Fondo de escena;Disponible;assets/mila/minijuegos/mj02/fondos/mj02_m03_ribera.png;
+MINIJUEGOS_MJ02_PERSONAJES_ESCUCHA;MJ02 / Conversaciones con Mila;personajes;Imagen;Disponible;assets/mila/minijuegos/mj02/personajes/escucha.png;
+MINIJUEGOS_MJ02_PERSONAJES_FELIZ;MJ02 / Conversaciones con Mila;personajes;Imagen;Disponible;assets/mila/minijuegos/mj02/personajes/feliz.png;
+MINIJUEGOS_MJ02_PERSONAJES_HABLA;MJ02 / Conversaciones con Mila;personajes;Imagen;Disponible;assets/mila/minijuegos/mj02/personajes/habla.png;
+MINIJUEGOS_MJ02_PERSONAJES_SALUDA;MJ02 / Conversaciones con Mila;personajes;Imagen;Disponible;assets/mila/minijuegos/mj02/personajes/saluda.png;
+MINIJUEGOS_MJ02_UI_BANNER_MISION_SIN_TEXTO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/banner_mision_sin_texto.png;
+MINIJUEGOS_MJ02_UI_BOTON_REDONDO_SIN_ICONO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/boton_redondo_sin_icono.png;
+MINIJUEGOS_MJ02_UI_BOTON_VERDE_SIN_TEXTO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/boton_verde_sin_texto.png;
+MINIJUEGOS_MJ02_UI_BURBUJA_DIALOGO_SIN_TEXTO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/burbuja_dialogo_sin_texto.png;
+MINIJUEGOS_MJ02_UI_CONTADOR_SIN_TEXTO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/contador_sin_texto.png;
+MINIJUEGOS_MJ02_UI_PANEL_DIALOGO_SIN_TEXTO;MJ02 / Conversaciones con Mila;ui;Imagen;Referencia del paquete;assets/mila/minijuegos/mj02/ui/panel_dialogo_sin_texto.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E01_CHACRA_AUJU_NANTU;MJ03 / El relato perdido;R01 / Escena 01;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E01_CHACRA_Auju_Nantu.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E02_TINAJA_EXPRESIONES;MJ03 / El relato perdido;R01 / Escena 02;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E02_TINAJA_EXPRESIONES.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E02_TINAJA_SECRETO_AUJU;MJ03 / El relato perdido;R01 / Escena 02;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E02_TINAJA_Secreto_Auju.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E03_ASCENSO_EXPRESIONES;MJ03 / El relato perdido;R01 / Escena 03;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E03_ASCENSO_EXPRESIONES.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E03_ASCENSO_NANTU;MJ03 / El relato perdido;R01 / Escena 03;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E03_ASCENSO_Nantu.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E04_TRANSFORMACION_AUJU_ETSA;MJ03 / El relato perdido;R01 / Escena 04;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E04_TRANSFORMACION_Auju_Etsa.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E04_TRANSFORMACION_EXPRESIONES;MJ03 / El relato perdido;R01 / Escena 04;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E04_TRANSFORMACION_EXPRESIONES.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_AUJU_AVE_ATLAS_ALAS;MJ03 / El relato perdido;R01 / Escena 05;Atlas de alas;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_AUJU_AVE_ATLAS_ALAS.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E05_AVE_LUNA_FINAL;MJ03 / El relato perdido;R01 / Escena 05;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E05_AVE_LUNA_FINAL.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_E05_BOSQUE_LUNAR_VUELO;MJ03 / El relato perdido;R01 / Escena 05;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_E05_BOSQUE_LUNAR_VUELO.png;
+MINIJUEGOS_MJ03_RELATOS_R01_AUJU_NANTU_ESCENAS_4X3_R01_AUJU_NANTU_ATLAS_RETRATOS;MJ03 / El relato perdido;R01 / Escenas 02–03;Atlas de retratos;En uso;assets/mila/minijuegos/mj03/relatos/r01_auju_nantu/escenas_4x3/R01_AUJU_NANTU_ATLAS_RETRATOS.png;
+ICONOS_MJ_01_BOSQUE;Mapa / Tarjetas;mj_01_bosque;Imagen;Disponible;assets/mila/iconos/mj_01_bosque.png;
+ICONOS_MJ_02_CONVERSACIONES;Mapa / Tarjetas;mj_02_conversaciones;Imagen;Disponible;assets/mila/iconos/mj_02_conversaciones.png;
+ICONOS_MJ_03_RELATO;Mapa / Tarjetas;mj_03_relato;Imagen;Disponible;assets/mila/iconos/mj_03_relato.png;
+ICONOS_MJ_04_MATEMATICA;Mapa / Tarjetas;mj_04_matematica;Imagen;Disponible;assets/mila/iconos/mj_04_matematica.png;
+ICONOS_MJ_05_GUARDIANES;Mapa / Tarjetas;mj_05_guardianes;Imagen;Disponible;assets/mila/iconos/mj_05_guardianes.png;
+ICONOS_MJ_06_DETECTIVES;Mapa / Tarjetas;mj_06_detectives;Imagen;Disponible;assets/mila/iconos/mj_06_detectives.png;
+ANIMACIONES_CELEBRAR_00;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/00.png;
+ANIMACIONES_CELEBRAR_01;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/01.png;
+ANIMACIONES_CELEBRAR_02;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/02.png;
+ANIMACIONES_CELEBRAR_03;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/03.png;
+ANIMACIONES_CELEBRAR_04;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/04.png;
+ANIMACIONES_CELEBRAR_05;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/05.png;
+ANIMACIONES_CELEBRAR_06;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/06.png;
+ANIMACIONES_CELEBRAR_07;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/07.png;
+ANIMACIONES_CELEBRAR_08;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/08.png;
+ANIMACIONES_CELEBRAR_ATLAS_3X3;Mila / Animaciones originales;celebrar;Imagen;Disponible;assets/mila/animaciones/celebrar/atlas_3x3.png;
+ANIMACIONES_CELEBRAR_CELEBRAR_VISTA_PREVIA;Mila / Animaciones originales;celebrar;Imagen;Referencia visual;assets/mila/animaciones/celebrar/celebrar_vista_previa.gif;
+ANIMACIONES_HABLAR_00;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/00.png;
+ANIMACIONES_HABLAR_01;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/01.png;
+ANIMACIONES_HABLAR_02;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/02.png;
+ANIMACIONES_HABLAR_03;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/03.png;
+ANIMACIONES_HABLAR_04;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/04.png;
+ANIMACIONES_HABLAR_05;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/05.png;
+ANIMACIONES_HABLAR_06;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/06.png;
+ANIMACIONES_HABLAR_07;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/07.png;
+ANIMACIONES_HABLAR_08;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/08.png;
+ANIMACIONES_HABLAR_ATLAS_3X3;Mila / Animaciones originales;hablar;Imagen;Disponible;assets/mila/animaciones/hablar/atlas_3x3.png;
+ANIMACIONES_HABLAR_HABLAR_VISTA_PREVIA;Mila / Animaciones originales;hablar;Imagen;Referencia visual;assets/mila/animaciones/hablar/hablar_vista_previa.gif;
+ANIMACIONES_SALUDAR_00;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/00.png;
+ANIMACIONES_SALUDAR_01;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/01.png;
+ANIMACIONES_SALUDAR_02;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/02.png;
+ANIMACIONES_SALUDAR_03;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/03.png;
+ANIMACIONES_SALUDAR_04;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/04.png;
+ANIMACIONES_SALUDAR_05;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/05.png;
+ANIMACIONES_SALUDAR_06;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/06.png;
+ANIMACIONES_SALUDAR_07;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/07.png;
+ANIMACIONES_SALUDAR_08;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/08.png;
+ANIMACIONES_SALUDAR_ATLAS_3X3;Mila / Animaciones originales;saludar;Imagen;Disponible;assets/mila/animaciones/saludar/atlas_3x3.png;
+ANIMACIONES_SALUDAR_SALUDAR_VISTA_PREVIA;Mila / Animaciones originales;saludar;Imagen;Referencia visual;assets/mila/animaciones/saludar/saludar_vista_previa.gif;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_00;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/00.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_01;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/01.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_02;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/02.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_03;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/03.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_04;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/04.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_05;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/05.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_06;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/06.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_07;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/07.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_08;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/08.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_ATLAS_3X3;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Disponible;assets/mila/animaciones/saludar_cuerpo_completo/atlas_3x3.png;
+ANIMACIONES_SALUDAR_CUERPO_COMPLETO_SALUDAR_CUERPO_COMPLETO_VISTA_PREVIA;Mila / Animaciones originales;saludar_cuerpo_completo;Imagen;Referencia visual;assets/mila/animaciones/saludar_cuerpo_completo/saludar_cuerpo_completo_vista_previa.gif;
+PERSONAJES_MILA_GUIA;Mila / Arte original;mila_guia;Imagen;Disponible;assets/mila/personajes/mila_guia.png;
+R02_E01_PROPUESTA_Etsa_Jempe_Yakakau;MJ03 / El relato perdido;R02 / Escena 01;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E01_PROPUESTA_Etsa_Jempe_Yakakau.png;Jempe yakakaujai
+R02_E02_PRUEBA_Chacra_vs_Piedras;MJ03 / El relato perdido;R02 / Escena 02;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E02_PRUEBA_Chacra_vs_Piedras.png;Jempe yakakaujai
+R02_E03_IMPRESION_Etsa_Masato;MJ03 / El relato perdido;R02 / Escena 03;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E03_IMPRESION_Etsa_Masato.png;Jempe yakakaujai
+R02_E04_VERDAD_Cultivos_vs_Piedras;MJ03 / El relato perdido;R02 / Escena 04;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E04_VERDAD_Cultivos_vs_Piedras.png;Jempe yakakaujai
+R02_E05_DESENLACE_Jempe_Yakakau_Flores;MJ03 / El relato perdido;R02 / Escena 05;Fondo de escena;Original del paquete;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E05_DESENLACE_Jempe_Yakakau_Flores.png;Jempe yakakaujai
+R02_E01_ARTE_RELATO;MJ03 / El relato perdido;R02 / Escena 01;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E01_ARTE_RELATO.png;Jempe yakakaujai
+R02_E02_ARTE_RELATO;MJ03 / El relato perdido;R02 / Escena 02;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E02_ARTE_RELATO.png;Jempe yakakaujai
+R02_E03_ARTE_RELATO;MJ03 / El relato perdido;R02 / Escena 03;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E03_ARTE_RELATO.png;Jempe yakakaujai
+R02_E04_ARTE_RELATO;MJ03 / El relato perdido;R02 / Escena 04;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E04_ARTE_RELATO.png;Jempe yakakaujai
+R02_E05_ARTE_RELATO;MJ03 / El relato perdido;R02 / Escena 05;Fondo de escena;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E05_ARTE_RELATO.png;Jempe yakakaujai
+R02_E05_TRANSFORMA_YAKAKAU;MJ03 / El relato perdido;R02 / Escena 05;Fondo durante la transformación;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E05_TRANSFORMA_YAKAKAU.png;Jempe yakakaujai
+R02_E05_DESPUES_VUELO;MJ03 / El relato perdido;R02 / Escena 05;Fondo después de las transformaciones;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_E05_DESPUES_VUELO.png;Jempe yakakaujai
+R02_ETSA_ATLAS_GESTOS;MJ03 / El relato perdido;R02 / Escena 03;Atlas de expresión;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_ETSA_ATLAS_GESTOS.png;Jempe yakakaujai
+R02_AVES_ATLAS_ALAS;MJ03 / El relato perdido;R02 / Escena 05;Atlas de vuelo;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_AVES_ATLAS_ALAS.png;Jempe yakakaujai
+R02_KAYA_SPRITE;MJ03 / El relato perdido;R02 / Escenas 02 y 04;Sprite de piedra;En uso;assets/mila/minijuegos/mj03/relatos/r02_jempe_yakakau/escenas_prototipo/R02_KAYA_SPRITE.png;Jempe yakakaujai
+MATEMATICA_CANASTA;Módulo 2 / Matemática;1.º / Contamos y comparamos;Ilustración;En uso;assets/mila/matematica/math_canasta.png;Canasta
+MATEMATICA_YUCA;Módulo 2 / Matemática;1.º / Contamos y comparamos;Ilustración;En uso;assets/mila/matematica/math_yuca.png;Yuca

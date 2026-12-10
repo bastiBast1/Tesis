@@ -8,10 +8,15 @@ import 'package:flutter/services.dart'
     show CachingAssetBundle, LogicalKeyboardKey, rootBundle;
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mila/app/mila_route.dart';
 import 'package:mila/data/local/app_database.dart';
-import 'package:mila/features/adventures/adventure_motion.dart';
-import 'package:mila/main.dart';
-import 'package:mila/features/adventures/adventure_widgets.dart';
+import 'package:mila/features/animations/adventure_motion.dart';
+import 'package:mila/features/games/conversations/conversation_screen.dart';
+import 'package:mila/features/games/dialogue_catalog.dart';
+import 'package:mila/features/games/forest/forest_scene.dart';
+import 'package:mila/features/games/story/story_character_motion.dart';
+import 'package:mila/app/mila_app.dart';
+import 'package:mila/core/widgets/adventure_widgets.dart';
 
 class _PendingManifest extends CachingAssetBundle {
   final _pending = Completer<ByteData>();
@@ -53,7 +58,7 @@ void main() {
             widget is Image && widget.image == AssetImage('$greeting/0$i.png'),
       );
       FilledButton profileButton() => tester.widget<FilledButton>(
-        find.widgetWithText(FilledButton, 'Elegir mi perfil'),
+        find.widgetWithText(FilledButton, 'Soy estudiante'),
       );
 
       await tester.pumpWidget(MilaApp(database: database));
@@ -104,7 +109,7 @@ void main() {
     );
     expect(bundle.requested, isTrue);
     await tester.pump(const Duration(seconds: 5));
-    final choose = find.widgetWithText(FilledButton, 'Elegir mi perfil');
+    final choose = find.widgetWithText(FilledButton, 'Soy estudiante');
     expect(tester.widget<FilledButton>(choose).onPressed, isNotNull);
     await tester.tap(choose);
     await tester.pump();
@@ -137,7 +142,7 @@ void main() {
       expect(
         tester
             .widget<FilledButton>(
-              find.widgetWithText(FilledButton, 'Elegir mi perfil'),
+              find.widgetWithText(FilledButton, 'Soy estudiante'),
             )
             .onPressed,
         isNotNull,
@@ -243,10 +248,15 @@ void main() {
       ),
     );
 
-    await tester.runAsync(() => database.select(database.profiles).get());
+    await tester.runAsync(() async {
+      await database.select(database.profiles).get();
+      await DialogueCatalog.loadForest(rootBundle);
+      await ForestHotspots.load(rootBundle);
+    });
 
     await tester.pumpWidget(MilaApp(database: database));
-    expect(find.text('¡Bienvenido a la aventura!'), findsOneWidget);
+    expect(find.text('¡Bienvenido!'), findsOneWidget);
+    expect(find.text('Explora, juega y aprende con Mila'), findsOneWidget);
     expect(
       find.byWidgetPredicate(
         (widget) =>
@@ -256,7 +266,38 @@ void main() {
       ),
       findsOneWidget,
     );
-    await tester.tap(find.text('Elegir mi perfil'));
+    Future<void> tapLabel(String label) async {
+      final target = find.text(label);
+      await tester.ensureVisible(target);
+      await tester.pumpAndSettle();
+      await tester.tap(target);
+      await tester.pumpAndSettle();
+    }
+
+    await tapLabel('Soy docente');
+    await tester.enterText(find.byType(TextField), '0000');
+    await tapLabel('Entrar');
+    expect(find.text('El PIN es incorrecto.'), findsOneWidget);
+    await tester.enterText(
+      find.byType(TextField),
+      const String.fromEnvironment('MILA_TEACHER_PIN', defaultValue: '2468'),
+    );
+    await tapLabel('Entrar');
+    await tapLabel('Nueva tarea');
+    await tapLabel('Usar ejemplo de cantidad');
+    await tapLabel('Publicar tarea');
+    expect(find.text('Yucas en la chacra'), findsOneWidget);
+    await tapLabel('Nueva tarea');
+    await tapLabel('Matemática');
+    final communicationArea = find.text('Comunicación').last;
+    await tester.tap(communicationArea);
+    await tester.pumpAndSettle();
+    await tapLabel('Usar ejemplo de lectura');
+    await tapLabel('Publicar tarea');
+    expect(find.text('Los personajes de Auju nantujai'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Soy estudiante'));
     await tester.pumpAndSettle();
     expect(find.text('Crea un perfil para empezar.'), findsOneWidget);
 
@@ -273,6 +314,11 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.textContaining('¡Hola, Ana!'), findsOneWidget);
     expect(find.text('Mapa de Aventuras'), findsOneWidget);
+    await tapLabel('Mis tareas de Matemática');
+    expect(find.text('Yucas en la chacra'), findsOneWidget);
+    expect(find.text('Pendiente'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
 
     const modules = {
       'Módulo 1: Aprender awajún': [
@@ -281,9 +327,9 @@ void main() {
         'El relato perdido',
       ],
       'Módulo 2: Enseñar en awajún': [
-        'Matemática Mágica',
+        'Matemática',
         'Guardianes del bosque',
-        'Detectives del relato',
+        'Comunicación',
       ],
     };
     for (final module in modules.entries) {
@@ -300,13 +346,241 @@ void main() {
       for (final game in module.value) {
         await tester.ensureVisible(find.text(game));
         await tester.tap(find.text(game));
+        if (game == 'Conversaciones con Mila') {
+          await tester.pump();
+          await tester.pump(const Duration(milliseconds: 500));
+          expect(find.byType(ConversationMenuScreen), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          continue;
+        }
         await tester.pumpAndSettle();
+        if (game == 'Comunicación') {
+          await tapLabel('Temas y clases');
+          await tapLabel('¿Quién subió al cielo?');
+          await tapLabel('Auju');
+          expect(find.textContaining('Inténtalo otra vez.'), findsOneWidget);
+          await tapLabel('Nantu');
+          expect(find.textContaining('¡Encontraste la pista!'), findsOneWidget);
+          await tapLabel('Siguiente clase · ¿Qué pasó primero?');
+          expect(find.text('1.º de primaria · Clase 2 de 2'), findsOneWidget);
+          await tapLabel('Volver a las clases');
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tapLabel('Tareas asignadas');
+          expect(find.text('Yucas en la chacra'), findsNothing);
+          await tapLabel('Los personajes de Auju nantujai');
+          await tester.enterText(find.byType(TextFormField), 'Nantu');
+          await tapLabel('Entregar respuesta');
+          expect(find.text('Tarea entregada'), findsOneWidget);
+          for (var index = 0; index < 3; index++) {
+            await tester.pageBack();
+            await tester.pumpAndSettle();
+          }
+          continue;
+        }
+        if (game == 'Matemática') {
+          await tapLabel('Temas y clases');
+          expect(find.text('Formamos decenas'), findsOneWidget);
+          await tapLabel('Contamos y comparamos');
+          expect(find.text('Mila'), findsOneWidget);
+          await tapLabel('Canasta B');
+          expect(find.textContaining('Inténtalo otra vez.'), findsOneWidget);
+          await tapLabel('Canasta A');
+          expect(
+            find.text('¡Muy bien! Elegiste la respuesta correcta.'),
+            findsOneWidget,
+          );
+          expect(find.text('1.º de primaria · Clase 1 de 5'), findsOneWidget);
+          expect(find.text('Juntamos y quitamos'), findsOneWidget);
+          await tapLabel('Siguiente clase');
+          expect(find.text('1.º de primaria · Clase 2 de 5'), findsOneWidget);
+          expect(find.text('Encontramos lo que se repite'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tapLabel('Registramos y comparamos datos');
+          await tapLabel('Ver cómo se resuelve');
+          await tapLabel('Siguiente paso');
+          await tapLabel('Siguiente paso');
+          expect(find.textContaining('9 + 6 + 4 = 19'), findsOneWidget);
+          await tapLabel('Volver a las clases');
+          await tapLabel('Juntamos y quitamos');
+          await tapLabel('Ver cómo se resuelve');
+          await tapLabel('Siguiente paso');
+          await tapLabel('Siguiente paso');
+          expect(find.textContaining('7 + 4 = 11'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tapLabel('Tareas asignadas');
+          await tapLabel('Yucas en la chacra');
+          await tester.enterText(find.byType(TextFormField), ' 13 ');
+          await tapLabel('Entregar respuesta');
+          expect(find.text('Tarea entregada'), findsOneWidget);
+          expect(find.text('13'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          expect(find.text('Entregada'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          continue;
+        }
+        if (game == 'El relato perdido') {
+          expect(find.text('Jempe yakakaujai'), findsOneWidget);
+          await tester.tap(find.text('Auju nantujai'));
+          await tester.pumpAndSettle();
+          expect(find.text('Auju nantujai'), findsOneWidget);
+          final art = find.byKey(const ValueKey('mj03-scene-art'));
+          final panel = find.byKey(const ValueKey('mj03-dialogue-panel'));
+          expect(tester.getSize(art), const Size(800, 600));
+          expect(tester.getRect(panel).bottom, greaterThan(560));
+          final firstLine = find.widgetWithText(FilledButton, 'Continuar');
+          await tester.tap(firstLine);
+          await tester.pumpAndSettle();
+          final camera = find.ancestor(
+            of: art,
+            matching: find.byType(AnimatedScale),
+          );
+          expect(tester.widget<AnimatedScale>(camera).scale, 1);
+          tester.platformDispatcher.accessibilityFeaturesTestValue =
+              const FakeAccessibilityFeatures();
+          await tester.pumpAndSettle();
+          expect(tester.widget<AnimatedScale>(camera).scale, greaterThan(1));
+          tester.platformDispatcher.accessibilityFeaturesTestValue =
+              const FakeAccessibilityFeatures(disableAnimations: true);
+          await tester.pumpAndSettle();
+          final speakingPortraits = <String>{};
+          var sawBird = false;
+          for (final answer in [
+            ...List.filled(3, 'Continuar'),
+            'Yuwí',
+            'Siguiente escena',
+            ...List.filled(4, 'Continuar'),
+            'Jéga',
+            'Siguiente escena',
+            ...List.filled(5, 'Continuar'),
+            'Nantu',
+            'Siguiente escena',
+            ...List.filled(3, 'Continuar'),
+            'Etsa',
+            'Siguiente escena',
+            ...List.filled(3, 'Continuar'),
+            'Auju',
+            'Nantu',
+            'Continuar',
+            'Auju',
+            'Continuar',
+          ]) {
+            final button = find.widgetWithText(FilledButton, answer);
+            await tester.ensureVisible(button);
+            await tester.pumpAndSettle();
+            await tester.tap(button);
+            await tester.pumpAndSettle();
+            if (answer == 'Yuwí') {
+              expect(
+                find.descendant(of: button, matching: find.byIcon(Icons.check)),
+                findsOneWidget,
+              );
+            }
+            for (final portrait in tester.widgetList<StorySpeakingPortrait>(
+              find.byType(StorySpeakingPortrait),
+            )) {
+              speakingPortraits.add(portrait.speaker);
+            }
+            sawBird |= find.byType(StoryBirdFlight).evaluate().isNotEmpty;
+          }
+          expect(speakingPortraits, {'Auju', 'Nantu'});
+          expect(sawBird, isTrue);
+          expect(find.text('¡Completaste el relato!'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tester.tap(find.text('Jempe yakakaujai'));
+          await tester.pumpAndSettle();
+          expect(
+            find.text('Etsa nawanjin jukitatus sumainau.'),
+            findsOneWidget,
+          );
+          final jempeMotions = <JempeMotion>{};
+          var sawEtsaPortrait = false;
+          for (final answer in [
+            ...List.filled(3, 'Continuar'),
+            'Jempe',
+            'Seguir el relato',
+            ...List.filled(5, 'Continuar'),
+            'Kaya',
+            'Seguir el relato',
+            ...List.filled(4, 'Continuar'),
+            'El recipiente pequeño',
+            'El recipiente grande',
+            'Seguir el relato',
+            ...List.filled(4, 'Continuar'),
+            'Aja',
+            'Seguir el relato',
+            ...List.filled(6, 'Continuar'),
+            'Jempe',
+            'Continuar',
+            'Kaya',
+            'Continuar',
+            'Etsa',
+            'Continuar',
+          ]) {
+            final button = find.widgetWithText(FilledButton, answer);
+            await tester.ensureVisible(button);
+            await tester.pumpAndSettle();
+            await tester.tap(button);
+            await tester.pumpAndSettle();
+            jempeMotions.addAll(
+              tester
+                  .widgetList<JempeSceneMotion>(find.byType(JempeSceneMotion))
+                  .map((motion) => motion.motion),
+            );
+            sawEtsaPortrait |= tester
+                .widgetList<StorySpeakingPortrait>(
+                  find.byType(StorySpeakingPortrait),
+                )
+                .any((portrait) => portrait.speaker == 'Etsa');
+          }
+          expect(jempeMotions, JempeMotion.values.toSet());
+          expect(sawEtsaPortrait, isTrue);
+          expect(find.text('¡Completaste el relato!'), findsOneWidget);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          continue;
+        }
+        if (game == 'El bosque habla') {
+          expect(find.text('Orilla del río'), findsOneWidget);
+          expect(find.text('Patio de la casa'), findsOneWidget);
+          expect(find.text('Chacra'), findsOneWidget);
+          final firstMission = find.text('Explorando nuestro entorno');
+          await tester.ensureVisible(firstMission);
+          await tester.tap(firstMission);
+          await tester.pumpAndSettle();
+          expect(
+            find.text('Misión 1 - Explorando nuestro entorno'),
+            findsOneWidget,
+          );
+          expect(find.text('¡Vamos!'), findsOneWidget);
+          expect(find.text('Escuchar en awajún'), findsNothing);
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          continue;
+        }
         expect(find.text(game), findsOneWidget);
         expect(
           find.text('Próximamente podrás jugar esta aventura.'),
           findsOneWidget,
         );
-        await tester.tap(find.text('Volver al módulo'));
+        final back = find.text('Volver al módulo');
+        await tester.ensureVisible(back);
+        await tester.pumpAndSettle();
+        await tester.tap(back);
         await tester.pumpAndSettle();
       }
       await tester.pageBack();
@@ -332,11 +606,17 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('El relato perdido'));
     await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Auju nantujai'));
+    await tester.tap(find.text('Auju nantujai'));
+    await tester.pumpAndSettle();
+    expect(find.text('Auju nantujai'), findsOneWidget);
     expect(
-      find.text('Próximamente podrás jugar esta aventura.'),
-      findsOneWidget,
+      tester.getSize(find.byKey(const ValueKey('mj03-scene-art'))),
+      const Size(390, 600),
     );
     expect(tester.takeException(), isNull);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.pageBack();

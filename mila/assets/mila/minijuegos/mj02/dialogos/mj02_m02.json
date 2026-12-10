@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "mission_id": "mj02_m02",
+  "minigame_id": "mj02",
+  "title_es": "Nos conocemos",
+  "subtitle_es": "Preguntas para conocernos",
+  "locale_source": "agr",
+  "locale_support": "es-PE",
+  "text_review_status": "PROVISIONAL_VALIDACION_NAZARETH_PENDIENTE",
+  "background_asset": "assets/mila/minijuegos/mj02/fondos/mj02_m02_vivienda.png",
+  "intro_es": "Mila está junto a una vivienda. Vamos a practicar dos preguntas para conocernos.",
+  "outro_es": "¡Muy bien! Ahora reconoces preguntas para conocer a otra persona.",
+  "progress_total": 3,
+  "initial_translation_visible": true,
+  "allow_hide_translation_on_replay": true,
+  "audio_enabled": false,
+  "speech_recognition_enabled": false,
+  "requires_internet": false,
+  "bonus_expression": [],
+  "steps": [
+    {
+      "step_id": "nombre_significado",
+      "type": "teach_then_choice",
+      "mila_pose": "habla",
+      "teach": {
+        "awajun_text": "Yaita dagmesh?",
+        "spanish_text": "¿Cómo te llamas?",
+        "narration_es": "Podemos preguntar el nombre de una persona.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Qué significa «Yaita dagmesh?»?",
+        "choice_kind": "spanish",
+        "choices": [
+          {
+            "id": "nombre",
+            "awajun_text": null,
+            "spanish_text": "¿Cómo te llamas?"
+          },
+          {
+            "id": "origen",
+            "awajun_text": null,
+            "spanish_text": "¿De dónde eres?"
+          },
+          {
+            "id": "estado",
+            "awajun_text": null,
+            "spanish_text": "¿Cómo estás?"
+          }
+        ],
+        "correct_choice_id": "nombre",
+        "hint_es": "Pregunta por el nombre.",
+        "correct_feedback_es": "¡Correcto! Es una pregunta por el nombre.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "origen_significado",
+      "type": "teach_then_choice",
+      "mila_pose": "habla",
+      "teach": {
+        "awajun_text": "Tuwiyampaitpa?",
+        "spanish_text": "¿De dónde eres?",
+        "narration_es": "También podemos preguntar por la procedencia.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Qué significa «Tuwiyampaitpa?»?",
+        "choice_kind": "spanish",
+        "choices": [
+          {
+            "id": "nombre",
+            "awajun_text": null,
+            "spanish_text": "¿Cómo te llamas?"
+          },
+          {
+            "id": "gracias",
+            "awajun_text": null,
+            "spanish_text": "Gracias"
+          },
+          {
+            "id": "origen",
+            "awajun_text": null,
+            "spanish_text": "¿De dónde eres?"
+          }
+        ],
+        "correct_choice_id": "origen",
+        "hint_es": "Pregunta por el lugar de procedencia.",
+        "correct_feedback_es": "¡Bien! Reconociste la pregunta por la procedencia.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    },
+    {
+      "step_id": "elige_nombre",
+      "type": "teach_then_choice",
+      "mila_pose": "escucha",
+      "teach": {
+        "awajun_text": "Yaita dagmesh?",
+        "spanish_text": "¿Cómo te llamas?",
+        "narration_es": "Hagamos una práctica final.",
+        "show_spanish_by_default": true
+      },
+      "challenge": {
+        "prompt_es": "¿Qué expresión utilizarías para preguntar el nombre?",
+        "choice_kind": "awajun",
+        "choices": [
+          {
+            "id": "origen",
+            "awajun_text": "Tuwiyampaitpa?",
+            "spanish_text": "¿De dónde eres?"
+          },
+          {
+            "id": "nombre",
+            "awajun_text": "Yaita dagmesh?",
+            "spanish_text": "¿Cómo te llamas?"
+          },
+          {
+            "id": "estado",
+            "awajun_text": "Wajuk pujame?",
+            "spanish_text": "¿Cómo estás?"
+          }
+        ],
+        "correct_choice_id": "nombre",
+        "hint_es": "No preguntes por la procedencia, sino por el nombre.",
+        "correct_feedback_es": "¡Eso es! Ya sabes cómo hacer la pregunta.",
+        "incorrect_feedback_es": "Prueba otra respuesta. Puedes usar la pista.",
+        "hint_after_incorrect_attempts": 2,
+        "can_skip": false
+      },
+      "awajun_review_required": true,
+      "audio_awajun_asset": null,
+      "response_reference_audio_assets": []
+    }
+  ]
+}

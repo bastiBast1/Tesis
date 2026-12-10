@@ -1,0 +1,103 @@
+{
+  "mission_id": "MJ01-M04",
+  "dialogues": [
+    {
+      "id": "MJ01-M04-BIENVENIDA",
+      "role": "bienvenida",
+      "text_es": "¡Vamos a explorar!",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-D01",
+      "role": "instruccion",
+      "text_es": "Selecciona mama",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-OK01",
+      "role": "acierto",
+      "text_es": "¡Muy bien!",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-ERROR01",
+      "role": "error",
+      "text_es": "Observa la escena e inténtalo otra vez.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-PISTA01",
+      "role": "pista",
+      "text_es": "Mira la zona resaltada.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-D02",
+      "role": "instruccion",
+      "text_es": "Selecciona paampa",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-OK02",
+      "role": "acierto",
+      "text_es": "¡Muy bien!",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-ERROR02",
+      "role": "error",
+      "text_es": "Observa la escena e inténtalo otra vez.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-PISTA02",
+      "role": "pista",
+      "text_es": "Mira la zona resaltada.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-D03",
+      "role": "instruccion",
+      "text_es": "Selecciona shaa",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-OK03",
+      "role": "acierto",
+      "text_es": "¡Muy bien!",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-ERROR03",
+      "role": "error",
+      "text_es": "Observa la escena e inténtalo otra vez.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-PISTA03",
+      "role": "pista",
+      "text_es": "Mira la zona resaltada.",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    },
+    {
+      "id": "MJ01-M04-FINAL",
+      "role": "despedida",
+      "text_es": "¡Completaste los tres retos!",
+      "validation_status": "pendiente",
+      "speaker_id": "mila"
+    }
+  ]
+}
