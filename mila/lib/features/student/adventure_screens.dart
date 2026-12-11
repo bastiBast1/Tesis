@@ -33,6 +33,8 @@ class AdventureMenuScreen extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     return AdventureScaffold(
       title: 'Mapa de Aventuras',
+      landscapeAsset: 'assets/mila/fondos/mapa_rio_calido.png',
+      centerContent: true,
       children: [
         MilaScene(
           state: MilaState.greeting,
@@ -43,6 +45,7 @@ class AdventureMenuScreen extends StatelessWidget {
               AdventurePanel(
                 child: Text(
                   '¡Hola, ${profile.name}! ¿Qué deseas explorar?',
+                  textAlign: TextAlign.center,
                   style: text.headlineSmall?.copyWith(
                     color: adventureWood,
                     fontWeight: FontWeight.w900,
@@ -92,7 +95,7 @@ class AdventureMenuScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
               Align(
-                alignment: Alignment.centerRight,
+                alignment: Alignment.center,
                 child: ControlMotion(
                   child: FilledButton.icon(
                     style: adventureButtonStyle,

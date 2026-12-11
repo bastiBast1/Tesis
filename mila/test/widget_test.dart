@@ -292,9 +292,9 @@ void main() {
     final communicationArea = find.text('Comunicación').last;
     await tester.tap(communicationArea);
     await tester.pumpAndSettle();
-    await tapLabel('Usar ejemplo de lectura');
+    await tapLabel('Usar ejemplo en awajún');
     await tapLabel('Publicar tarea');
-    expect(find.text('Los personajes de Auju nantujai'), findsOneWidget);
+    expect(find.text('Un aviso para mis compañeros'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.tap(find.text('Soy estudiante'));
@@ -357,20 +357,34 @@ void main() {
         await tester.pumpAndSettle();
         if (game == 'Comunicación') {
           await tapLabel('Temas y clases');
-          await tapLabel('¿Quién subió al cielo?');
-          await tapLabel('Auju');
-          expect(find.textContaining('Inténtalo otra vez.'), findsOneWidget);
-          await tapLabel('Nantu');
-          expect(find.textContaining('¡Encontraste la pista!'), findsOneWidget);
-          await tapLabel('Siguiente clase · ¿Qué pasó primero?');
-          expect(find.text('1.º de primaria · Clase 2 de 2'), findsOneWidget);
+          await tapLabel('Escuchamos y conversamos sobre una experiencia');
+          expect(find.textContaining('Quien escucha'), findsOneWidget);
+          await tapLabel('Siguiente clase');
+          expect(find.text('Ujaniktin 1, p. 49'), findsOneWidget);
+          expect(
+            find.textContaining('Por la mañana como umarí.'),
+            findsOneWidget,
+          );
+          await tapLabel('Siguiente clase');
+          await tester.enterText(find.byType(TextField), 'Borrador de prueba');
+          expect(find.text('Borrador de prueba'), findsOneWidget);
+          await tapLabel('Volver a las clases');
+          await tapLabel(
+            'Leemos un texto informativo y explicamos su idea principal',
+          );
+          expect(find.text('Tsayag 2, p. 15'), findsOneWidget);
+          expect(find.textContaining('En la época seca'), findsOneWidget);
+          await tapLabel('Siguiente clase');
           await tapLabel('Volver a las clases');
           await tester.pageBack();
           await tester.pumpAndSettle();
           await tapLabel('Tareas asignadas');
           expect(find.text('Yucas en la chacra'), findsNothing);
-          await tapLabel('Los personajes de Auju nantujai');
-          await tester.enterText(find.byType(TextFormField), 'Nantu');
+          await tapLabel('Un aviso para mis compañeros');
+          await tester.enterText(
+            find.byType(TextFormField),
+            'Respuesta de prueba',
+          );
           await tapLabel('Entregar respuesta');
           expect(find.text('Tarea entregada'), findsOneWidget);
           for (var index = 0; index < 3; index++) {

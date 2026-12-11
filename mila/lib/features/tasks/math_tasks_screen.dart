@@ -22,12 +22,12 @@ const _examples = {
 
 const _communicationExamples = {
   1: (
-    title: 'Los personajes de Auju nantujai',
-    exercise: '¿Quién subió al cielo? Escribe el nombre del personaje.',
+    title: 'Un aviso para mis compañeros',
+    exercise: 'Escribe en awajún un aviso para contarle al aula qué material debe traer para el dibujo de mañana. Pide a alguien que lo lea y revisa si el aviso se entiende.',
   ),
   2: (
-    title: 'La pista de la chacra',
-    exercise: '¿Cómo descubrió Etsa que Jempe sí había trabajado? Escribe una pista del relato.',
+    title: 'Instrucciones para otro grupo',
+    exercise: 'Escribe en awajún al menos tres pasos para que otro grupo pueda realizar una actividad que tú conoces. Revisa si los pasos están en orden y si se entiende qué hacer en cada uno.',
   ),
 };
 
@@ -248,7 +248,7 @@ class _PublishTaskState extends State<_PublishTask> {
                 child: Text(
                   _subject == TaskSubject.math
                       ? 'Usar ejemplo de cantidad'
-                      : 'Usar ejemplo de lectura',
+                      : 'Usar ejemplo en awajún',
                 ),
               ),
               TextFormField(

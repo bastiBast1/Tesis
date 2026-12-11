@@ -157,6 +157,8 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
   bool _failed = false;
   bool _showTranslation = true;
   bool _highlight = false;
+  String? _selectedChoice;
+  final _recap = <ConversationStep>[];
   Timer? _hintTimer;
 
   @override
@@ -175,6 +177,7 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
     setState(() {
       _busy = true;
       _failed = false;
+      _selectedChoice = null;
     });
     try {
       final position = await widget.progress.restore(
@@ -208,7 +211,12 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
         attempted: attempted,
       );
       if (!mounted) return;
-      setState(() => _position = next);
+      setState(() {
+        _position = next;
+        if (!attempted || next.phase == ConversationPhase.correct) {
+          _selectedChoice = null;
+        }
+      });
       if (next.errors == 2 && attempted) _hint();
     } catch (_) {
       if (mounted) setState(() => _failed = true);
@@ -289,6 +297,19 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
                           ),
                         ),
                       ],
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(12),
+                      child: LinearProgressIndicator(
+                        value: (position?.completed ?? 0) / total,
+                        minHeight: 10,
+                        color: const Color(0xFFEAA529),
+                        backgroundColor: adventureCream,
+                        semanticsLabel: 'Avance de la conversación',
+                      ),
                     ),
                   ),
                   Expanded(
@@ -393,18 +414,31 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
     switch (phase) {
       case ConversationPhase.learn:
         return [
-          heading('Aprender'),
+          heading('Mila dice'),
           if (position.completed == 0 && mission.intro != null)
             Text(mission.intro!),
           if (step.narration case final String narration) Text(narration),
           gap,
-          Text(
-            step.expression,
-            textAlign: TextAlign.center,
-            style: _heading(context).copyWith(fontSize: 34),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: const Color(0xFFEDF5E4),
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                children: [
+                  Text(
+                    step.expression,
+                    textAlign: TextAlign.center,
+                    style: _heading(context).copyWith(fontSize: 32),
+                  ),
+                  if (_showTranslation || !widget.replay)
+                    Text(step.translation, textAlign: TextAlign.center),
+                ],
+              ),
+            ),
           ),
-          if (_showTranslation || !widget.replay)
-            Text(step.translation, textAlign: TextAlign.center),
           if (widget.replay)
             TextButton(
               onPressed: () =>
@@ -425,31 +459,48 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
         ];
       case ConversationPhase.practice:
         return [
-          heading('Practicar'),
+          heading('Tu turno'),
+          if (step.narration case final String narration) Text(narration),
           Text(challenge.prompt),
           gap,
           for (final choice in challenge.choices)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
-              child: OutlinedButton(
-                key: ValueKey((step.id, choice.id)),
-                style: OutlinedButton.styleFrom(
-                  foregroundColor: adventureWood,
-                  minimumSize: const Size(0, 52),
-                  backgroundColor: _highlight && choice.id == challenge.correct
-                      ? const Color(0xFFDAECA8)
-                      : Colors.white,
-                  side: BorderSide(
-                    color: _highlight && choice.id == challenge.correct
-                        ? const Color(0xFF386722)
-                        : adventureWood,
-                    width: 2,
+              child: Semantics(
+                selected: _selectedChoice == choice.id,
+                child: OutlinedButton(
+                  key: ValueKey((step.id, choice.id)),
+                  style: OutlinedButton.styleFrom(
+                    foregroundColor: adventureWood,
+                    minimumSize: const Size(0, 52),
+                    backgroundColor:
+                        _highlight && choice.id == challenge.correct
+                        ? const Color(0xFFDAECA8)
+                        : _selectedChoice == choice.id
+                        ? const Color(0xFFFFDB8C)
+                        : Colors.white,
+                    side: BorderSide(
+                      color: _highlight && choice.id == challenge.correct
+                          ? const Color(0xFF386722)
+                          : adventureWood,
+                      width: 2,
+                    ),
                   ),
+                  onPressed: _busy
+                      ? null
+                      : () => setState(() => _selectedChoice = choice.id),
+                  child: Text(choice.label, textAlign: TextAlign.center),
                 ),
-                onPressed: _busy ? null : () => _answer(challenge, choice.id),
-                child: Text(choice.label, textAlign: TextAlign.center),
               ),
             ),
+          FilledButton.icon(
+            style: adventureButtonStyle,
+            onPressed: _busy || _selectedChoice == null
+                ? null
+                : () => _answer(challenge, _selectedChoice!),
+            icon: const Icon(Icons.send_rounded),
+            label: const Text('Enviar respuesta'),
+          ),
           if (position.errors > 0)
             Semantics(liveRegion: true, child: Text(challenge.retry)),
           if (_highlight)
@@ -468,6 +519,13 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
       case ConversationPhase.correct:
         return [
           Semantics(liveRegion: true, child: heading(challenge.success)),
+          Text('Tu respuesta'),
+          Text(
+            challenge.choices
+                .firstWhere((choice) => choice.id == challenge.correct)
+                .label,
+            style: _heading(context),
+          ),
           gap,
           action(
             'Continuar',
@@ -481,9 +539,55 @@ class _ConversationMissionScreenState extends State<ConversationMissionScreen> {
           ),
         ];
       case ConversationPhase.finished:
+        final ordered =
+            _recap.length == mission.steps.length &&
+            List.generate(
+              mission.steps.length,
+              (index) => _recap[index] == mission.steps[index],
+            ).every((matches) => matches);
         return [
           heading('¡Misión completada!'),
           if (mission.outro case final String outro) Text(outro),
+          gap,
+          heading('Ordena lo que dijo Mila'),
+          const Text(
+            'Toca las frases en el orden en que aparecieron. Puedes quitar la última y probar otra vez.',
+          ),
+          gap,
+          for (final (index, item) in _recap.indexed)
+            ListTile(
+              dense: true,
+              leading: CircleAvatar(child: Text('${index + 1}')),
+              title: Text(item.expression),
+              subtitle: Text(item.translation),
+            ),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final item in mission.steps.reversed)
+                if (!_recap.contains(item))
+                  OutlinedButton(
+                    onPressed: () => setState(() => _recap.add(item)),
+                    child: Text(item.expression),
+                  ),
+            ],
+          ),
+          if (_recap.isNotEmpty && !ordered)
+            TextButton.icon(
+              onPressed: () => setState(() => _recap.removeLast()),
+              icon: const Icon(Icons.undo_rounded),
+              label: const Text('Quitar la última frase'),
+            ),
+          if (_recap.length == mission.steps.length)
+            Semantics(
+              liveRegion: true,
+              child: Text(
+                ordered
+                    ? '¡Así fue la conversación!'
+                    : 'Revisa el orden. ¿Qué frase dijo Mila primero?',
+              ),
+            ),
           gap,
           action(
             'Volver a Conversaciones con Mila',

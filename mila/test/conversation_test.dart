@@ -111,6 +111,7 @@ void main() {
     Future<void> tap(Finder finder) async {
       await waitFor(finder);
       await tester.ensureVisible(finder);
+      await tester.pump();
       await tester.tap(finder);
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
@@ -127,7 +128,7 @@ void main() {
 
     for (final mission in missions) {
       await tap(button('Empezar'));
-      await waitFor(find.text('Aprender'));
+      await waitFor(find.text('Mila dice'));
       expect(find.text('0/3'), findsOneWidget);
       for (final (index, step) in mission.steps.indexed) {
         await waitFor(find.text(step.expression));
@@ -143,10 +144,13 @@ void main() {
             (candidate) => candidate.id != step.challenge.correct,
           );
           await tap(choice(step, wrong.id));
+          expect(find.text(step.challenge.retry), findsNothing);
+          await tap(button('Enviar respuesta'));
           await waitFor(find.text(step.challenge.retry));
           expect(find.text('0/3'), findsOneWidget);
           expect(find.text(step.challenge.hint!), findsNothing);
           await tap(choice(step, wrong.id));
+          await tap(button('Enviar respuesta'));
           await waitFor(find.text(step.challenge.hint!));
           await tester.pump(const Duration(seconds: 4));
           expect(find.text(step.challenge.hint!), findsNothing);
@@ -179,6 +183,7 @@ void main() {
         }
 
         await tap(choice(step, step.challenge.correct));
+        await tap(button('Enviar respuesta'));
         await waitFor(find.text(step.challenge.success));
         expect(find.text('${index + 1}/3'), findsOneWidget);
         if (mission.index == 1 && index == 1) {
@@ -190,6 +195,16 @@ void main() {
         await tap(button('Continuar'));
       }
       await waitFor(find.text('¡Misión completada!'));
+      if (mission.index == 1) {
+        Finder phrase(ConversationStep step) =>
+            find.widgetWithText(OutlinedButton, step.expression);
+        await tap(phrase(mission.steps.last));
+        await tap(find.text('Quitar la última frase'));
+        for (final step in mission.steps) {
+          await tap(phrase(step));
+        }
+        expect(find.text('¡Así fue la conversación!'), findsOneWidget);
+      }
       await tap(button('Volver a Conversaciones con Mila'));
       await waitFor(button('Repetir'));
     }

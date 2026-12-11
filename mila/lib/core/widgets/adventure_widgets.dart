@@ -188,14 +188,19 @@ class AdventureScaffold extends StatelessWidget {
     super.key,
     required this.title,
     required this.children,
+    this.landscapeAsset = baguaLandscapeAsset,
+    this.centerContent = false,
   });
 
   final String title;
   final List<Widget> children;
+  final String landscapeAsset;
+  final bool centerContent;
 
   @override
   Widget build(BuildContext context) => Scaffold(
     body: AdventureBackdrop(
+      landscapeAsset: landscapeAsset,
       child: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 1180),
@@ -220,10 +225,35 @@ class AdventureScaffold extends StatelessWidget {
                 ),
               ),
               Expanded(
-                child: ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 28),
-                  children: children,
-                ),
+                child: centerContent
+                    ? LayoutBuilder(
+                        builder: (context, constraints) =>
+                            SingleChildScrollView(
+                              padding: const EdgeInsets.fromLTRB(
+                                16,
+                                14,
+                                16,
+                                28,
+                              ),
+                              child: ConstrainedBox(
+                                constraints: BoxConstraints(
+                                  minHeight: (constraints.maxHeight - 42)
+                                      .clamp(0.0, double.infinity)
+                                      .toDouble(),
+                                ),
+                                child: Column(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  crossAxisAlignment:
+                                      CrossAxisAlignment.stretch,
+                                  children: children,
+                                ),
+                              ),
+                            ),
+                      )
+                    : ListView(
+                        padding: const EdgeInsets.fromLTRB(16, 14, 16, 28),
+                        children: children,
+                      ),
               ),
             ],
           ),
