@@ -43,7 +43,7 @@ flutter:
 
 El manifest JSON es metadato de documentación / herramienta; si el código lo lee en runtime, habrá que declarar su ruta individual también.
 
-## Regla de prioridad
+## Regla de prioridades
 
 El BRIEF V3 prevalece sobre las instrucciones anteriores. No mostrar **Mila** como gran título de la bienvenida aunque las láminas antiguas lo contengan. La intro acaba en <=5 s, Mila aparece al final. Menú 2 módulos. LMS docente separado y remoto **futuro**, no implementado por este paquete.
 
